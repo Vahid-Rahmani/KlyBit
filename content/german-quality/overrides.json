@@ -200,6 +200,66 @@
         "fa": "ضمیر صحیح «mir» است چون فعل «gehören» داتیو می‌خواهد."
       },
       "reason": "Added genitive phrase and temporal adverb increase difficulty."
+    },
+    "b1-q-modalverben-c-g-m1": {
+      "id": "b1-q-modalverben-c-g-m1-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Obwohl du gestern spät ins Bett gegangen bist, ___ du heute früh aufstehen.",
+      "options": [
+        "musst",
+        "muss",
+        "müssen",
+        "müsst"
+      ],
+      "correctIndex": 0,
+      "answer": "musst",
+      "translationFa": "اگرچه تو دیروز دیر به خواب رفتی، تو باید امروز زود بیدار شوی.",
+      "shortExplanation": {
+        "de": "Das richtige Modalverb ist „musst“, weil das Subjekt „du“ die zweite Person Singular erfordert und das Verb an zweiter Stelle steht.",
+        "fa": "فعل مُدال برای du باید musst باشد، چون فاعل شخص دوم مفرد است."
+      },
+      "reason": "Added subordinate clause and longer sentence, making subject-verb agreement less obvious."
+    },
+    "b1-q-modalverben-c-m1": {
+      "id": "b1-q-modalverben-c-m1-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Weil der Zug Verspätung hat, ___ wir morgen früher aufstehen, um den Anschluss zu schaffen.",
+      "options": [
+        "müssen",
+        "muss",
+        "musst",
+        "müsst"
+      ],
+      "correctIndex": 0,
+      "answer": "müssen",
+      "translationFa": "چون قطار دیر کرده است، ما باید فردا زودتر بیدار شویم تا ارتباط را برقرار کنیم.",
+      "shortExplanation": {
+        "de": "Das richtige Modalverb ist „müssen“, weil das Subjekt „wir“ die erste Person Plural erfordert und das Verb an zweiter Stelle steht.",
+        "fa": "برای فاعل wir شکل درست müssen است، چون شخص اول جمع است."
+      },
+      "reason": "Added causal subordinate clause and longer sentence, requiring correct verb position."
+    },
+    "b1-q-modalverben-c-m10": {
+      "id": "b1-q-modalverben-c-m10-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Obwohl das Schild deutlich sichtbar ist, ___ du hier nicht parken, weil es eine Feuerwehrzufahrt ist.",
+      "options": [
+        "darfst",
+        "darf",
+        "dürfen",
+        "dürft"
+      ],
+      "correctIndex": 0,
+      "answer": "darfst",
+      "translationFa": "اگرچه تابلو به وضوح دیده می‌شود، تو اینجا اجازه پارک کردن نداری، چون این راه آتشی‌نشانی است.",
+      "shortExplanation": {
+        "de": "Die korrekte Form ist „darfst“, da das Subjekt „du“ die zweite Person Singular verlangt und das Modalverb an zweiter Position steht.",
+        "fa": "برای du شکل درست darfst است، چون شخص دوم مفرد است."
+      },
+      "reason": "Added concessive clause and longer context, making the modal verb less obvious."
     }
   }
 }
