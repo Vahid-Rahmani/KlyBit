@@ -260,6 +260,66 @@
         "fa": "برای du شکل درست darfst است، چون شخص دوم مفرد است."
       },
       "reason": "Added concessive clause and longer context, making the modal verb less obvious."
+    },
+    "b1-q-passiv-c-g-p1": {
+      "id": "b1-q-passiv-c-g-p1-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Die morgige Klausur, die der Professor bereits angekündigt hat, ___ morgen korrigiert.",
+      "options": [
+        "wird",
+        "werden",
+        "wurde",
+        "ist"
+      ],
+      "correctIndex": 0,
+      "answer": "wird",
+      "translationFa": "آزمون فردا، که استاد قبلاً اعلام کرده، فردا تصحیح می‌شود.",
+      "shortExplanation": {
+        "de": "Im Passiv Präsens steht das Hilfsverb wird vor dem Partizip II korrigiert.",
+        "fa": "در حالت مجهول حال، فعل کمکی wird با فاعل مفرد به کار می‌رود."
+      },
+      "reason": "Added a relative clause and the less frequent noun \"Klausur\" to increase sentence complexity."
+    },
+    "b1-q-passiv-c-g-p12": {
+      "id": "b1-q-passiv-c-g-p12-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Die umfangreichen Testergebnisse, die gestern ausgewertet wurden, ___ morgen veröffentlicht.",
+      "options": [
+        "werden",
+        "wird",
+        "wurden",
+        "sind"
+      ],
+      "correctIndex": 0,
+      "answer": "werden",
+      "translationFa": "نتایج گسترده آزمون، که دیروز ارزیابی شدند، فردا منتشر می‌شوند.",
+      "shortExplanation": {
+        "de": "Im Passiv Präsens Plural wird das Hilfsverb werden vor dem Partizip II veröffentlicht verwendet.",
+        "fa": "در مجهول حال جمع، فعل کمکی werden به کار می‌رود."
+      },
+      "reason": "Inserted a relative clause and a plural noun phrase to make the subject less obvious."
+    },
+    "b1-q-passiv-c-g-p5": {
+      "id": "b1-q-passiv-c-g-p5-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Das mehrgängige Menü, das der Koch soeben zubereitet hat, ___ gerade serviert.",
+      "options": [
+        "wird",
+        "werden",
+        "wurde",
+        "ist"
+      ],
+      "correctIndex": 0,
+      "answer": "wird",
+      "translationFa": "منوی چند‌مرحله‌ای، که آشپز تازه تهیه کرده، همین الان سرو می‌شود.",
+      "shortExplanation": {
+        "de": "Im Passiv Präsens Singular steht das Hilfsverb wird vor dem Partizip II serviert.",
+        "fa": "در مجهول حال مفرد، فعل کمکی wird استفاده می‌شود."
+      },
+      "reason": "Added a subordinate clause and the less common noun \"Menü\" to raise difficulty."
     }
   }
 }
