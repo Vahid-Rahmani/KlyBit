@@ -320,6 +320,66 @@
         "fa": "در مجهول حال مفرد، فعل کمکی wird استفاده می‌شود."
       },
       "reason": "Added a subordinate clause and the less common noun \"Menü\" to raise difficulty."
+    },
+    "b1-q-relativsatz-c-r1": {
+      "id": "b1-q-relativsatz-c-r1-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Das ist der Mann, ___ ich gestern beim Spaziergang im Park gesehen habe.",
+      "options": [
+        "der",
+        "dem",
+        "den",
+        "dessen"
+      ],
+      "correctIndex": 2,
+      "answer": "den",
+      "translationFa": "این همان مردی است که دیروز در حین قدم‌زدن در پارک دیده‌ام.",
+      "shortExplanation": {
+        "de": "Das Relativpronomen muss im Akkusativ stehen, daher ist „den“ die richtige Form.",
+        "fa": "ضمیر موصولی باید در حالت مفعول (اکوزاتیو) باشد؛ بنابراین «den» صحیح است."
+      },
+      "reason": "Longer sentence with subordinate temporal clause and less frequent verb phrase."
+    },
+    "b1-q-relativsatz-c-r10": {
+      "id": "b1-q-relativsatz-c-r10-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Das Tier, ___ Fell nach dem Regen nass ist, zittert.",
+      "options": [
+        "denen",
+        "der",
+        "dessen",
+        "dem"
+      ],
+      "correctIndex": 2,
+      "answer": "dessen",
+      "translationFa": "حیوانی که پوستش بعد از باران خیس است، می‌لرزد.",
+      "shortExplanation": {
+        "de": "Im Genitiv zeigt das Relativpronomen Besitz an, deshalb passt „dessen“ zum Neutrum „Tier“.",
+        "fa": "در حالت ملکی (جنیتی) ضمیر موصولی «dessen» برای اسم مذکر/مخنث «Tier» استفاده می‌شود."
+      },
+      "reason": "Less frequent noun 'Tier' and added prepositional phrase 'nach dem Regen'."
+    },
+    "b1-q-relativsatz-c-r11": {
+      "id": "b1-q-relativsatz-c-r11-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Die Stadt, ___ ich vor vielen Jahren geboren bin, ist klein.",
+      "options": [
+        "in die",
+        "in der",
+        "in dem",
+        "in den"
+      ],
+      "correctIndex": 1,
+      "answer": "in der",
+      "translationFa": "شهری که من سال‌ها پیش در آن متولد شده‌ام، کوچک است.",
+      "shortExplanation": {
+        "de": "Die Präposition „in“ verlangt hier den Dativ, daher ist „in der“ die korrekte Form.",
+        "fa": "حرف اضافه «in» با حالت داتیو (مکان سکون) به کار می‌رود؛ بنابراین «in der» درست است."
+      },
+      "reason": "Added temporal subordinate clause 'vor vielen Jahren' and longer context."
     }
   }
 }
