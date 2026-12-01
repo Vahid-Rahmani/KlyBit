@@ -380,6 +380,66 @@
         "fa": "حرف اضافه «in» با حالت داتیو (مکان سکون) به کار می‌رود؛ بنابراین «in der» درست است."
       },
       "reason": "Added temporal subordinate clause 'vor vielen Jahren' and longer context."
+    },
+    "b1-q-wechsel-c-w1": {
+      "id": "b1-q-wechsel-c-w1-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Weil das Licht nicht funktioniert, stelle ich die alte Stehlampe ___ schweren Eichentisch.",
+      "options": [
+        "auf dem",
+        "auf den",
+        "auf der",
+        "auf die"
+      ],
+      "correctIndex": 1,
+      "answer": "auf den",
+      "translationFa": "چون چراغ کار نمی‌کند، من چراغ قدیمی ایستاده را روی میز بلوط سنگین می‌گذارم.",
+      "shortExplanation": {
+        "de": "Die richtige Form ist auf den, weil die Präposition auf eine Bewegung zum Ziel anzeigt.",
+        "fa": "فرم درست auf den است چون پیشوند auf حرکت به مقصد را نشان می‌دهد."
+      },
+      "reason": "Longer sentence with subordinate clause and less common masculine noun 'Eichentisch' increases difficulty."
+    },
+    "b1-q-wechsel-c-w10": {
+      "id": "b1-q-wechsel-c-w10-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Nachdem ich das schwere Lexikon gelesen habe, lege ich es ___ massiven Schreibtisch.",
+      "options": [
+        "auf dem",
+        "auf den",
+        "auf der",
+        "auf die"
+      ],
+      "correctIndex": 1,
+      "answer": "auf den",
+      "translationFa": "بعد از اینکه واژه‌نامه سنگین را خواندم، آن را روی میز تحریر سنگین می‌گذارم.",
+      "shortExplanation": {
+        "de": "Die richtige Form ist auf den, da das Verb legen eine Richtungsbewegung zum Ziel ausdrückt.",
+        "fa": "فرم درست auf den است چون فعل legen حرکت به سمت مقصد را بیان می‌کند."
+      },
+      "reason": "Subordinate clause and less frequent masculine noun 'Schreibtisch' raise difficulty."
+    },
+    "b1-q-wechsel-c-w11": {
+      "id": "b1-q-wechsel-c-w11-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Das alte, vergessene Buch liegt seit Jahren ___ antiken Schreibtisch.",
+      "options": [
+        "auf dem",
+        "auf den",
+        "auf der",
+        "auf die"
+      ],
+      "correctIndex": 0,
+      "answer": "auf dem",
+      "translationFa": "کتاب قدیمی و فراموش‌شده سال‌ها روی میز تحریر کهنه قرار دارد.",
+      "shortExplanation": {
+        "de": "Die richtige Form ist auf dem, weil liegen einen statischen Ort angibt und der Dativ erforderlich ist.",
+        "fa": "فرم درست auf dem است چون liegen مکان ثابت را نشان می‌دهد و داتیو لازم است."
+      },
+      "reason": "Complex noun phrase with adjectives and less common masculine noun 'Schreibtisch' makes it harder."
     }
   }
 }
