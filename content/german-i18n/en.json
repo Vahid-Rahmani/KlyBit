@@ -189,7 +189,15 @@
   "l:relativsaetze:1:ex2": "The book that you are reading is good.",
   "l:relativsaetze:1:title": "Nominative and Accusative",
   "l:relativsaetze:2:body": "In the dative case the relative pronouns are dem, der, dem, den; in the genitive they are dessen, deren, dessen, deren. When a preposition is used, it precedes the pronoun, e.g., mit der or an dem.",
+  "l:relativsaetze:2:ex0": "The woman I am helping is my neighbor.",
+  "l:relativsaetze:2:ex1": "The man whose car is parked here is my uncle.",
+  "l:relativsaetze:2:ex2": "The topic we are talking about is important.",
   "l:relativsaetze:2:title": "Dative, Genitive, and Prepositions",
+  "l:relativsaetze:3:body": "For places you can use \"wo\" (e.g., die Stadt, wo ich wohne). After \"alles\", \"etwas\", \"nichts\", and \"das\" you can use \"was\" (e.g., alles, was ich weiß), and relative clauses are always separated by commas.",
+  "l:relativsaetze:3:ex0": "That is the city where I was born.",
+  "l:relativsaetze:3:ex1": "That is everything I know.",
+  "l:relativsaetze:3:ex2": "The course I am attending is online.",
+  "l:relativsaetze:3:title": "wo, was, and the Comma",
   "l:relativsaetze:intro": "A relative clause describes a noun more precisely. The relative pronoun takes the gender and number of the antecedent; its case depends on its role in the relative clause.",
   "l:trennbare-verben:0:body": "Typical separable prefixes are auf‑, an‑, aus‑, ein‑, mit‑, zu‑, ab‑, vor‑, nach‑, zurück‑, weg‑, her‑, hin‑, los‑, fest‑, weiter‑ and zusammen‑. The stressed first syllable helps you hear them: AUFstehen, ANrufen, MITkommen.",
   "l:trennbare-verben:0:ex0": "I get up early.",
@@ -338,5 +346,7 @@
   "m:verben-praepositionen:summary": "Verbs with fixed prepositions such as warten auf, sich interessieren für, teilnehmen an and their cases.",
   "m:verben-praepositionen:title": "Verbs with Fixed Prepositions",
   "m:wechselpraepositionen:summary": "The nine two-way prepositions (in, an, auf, unter, über, vor, hinter, neben, zwischen) take the dative for location (Wo?) and the accusative for direction (Wohin?).",
-  "m:wechselpraepositionen:title": "Two-way prepositions"
+  "m:wechselpraepositionen:title": "Two-way prepositions",
+  "m:zeiten:summary": "The main German tenses are present, perfect, preterite, pluperfect, and future.",
+  "m:zeiten:title": "Verb Tenses"
 }
