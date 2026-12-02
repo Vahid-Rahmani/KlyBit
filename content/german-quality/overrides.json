@@ -560,6 +560,66 @@
         "fa": "درست «zu bearbeiten» است، چون فاعل در هر دو بخش «دانشجوی زن» می‌باشد."
       },
       "reason": "Genitive construction, plural context, and low‑frequency noun 'Semesterpause' make the item harder."
+    },
+    "daz-007": {
+      "id": "daz-007-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Obwohl wir uns gut vorbereitet haben, hoffen wir, die schwierige Prüfung ___ .",
+      "options": [
+        "dass wir bestehen",
+        "zu bestehen",
+        "bestehen",
+        "bestanden"
+      ],
+      "correctIndex": 1,
+      "answer": "zu bestehen",
+      "translationFa": "با وجود اینکه ما به خوبی آماده‌작업 کرده‌ایم، امیدواریم در آزمون سخت قبول شویم.",
+      "shortExplanation": {
+        "de": "In diesem Satz ist „zu bestehen“ richtig, weil das Subjekt „wir“ in beiden Teilen gleich bleibt und nach „hoffen“ der zu-Infinitiv steht.",
+        "fa": "در این جمله «zu bestehen» درست است، چون فاعل هر دو بخش «wir» است و بعد از «hoffen» باید zu + مصدر بیاید."
+      },
+      "reason": "Added a concessive subordinate clause and a less frequent adjective to increase sentence length and cognitive load."
+    },
+    "daz-008": {
+      "id": "daz-008-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Nachdem er den ganzen Abend gearbeitet hat, versucht er, früher ___ .",
+      "options": [
+        "dass er aufsteht",
+        "aufstehen",
+        "aufzustehen",
+        "aufgestanden"
+      ],
+      "correctIndex": 2,
+      "answer": "aufzustehen",
+      "translationFa": "بعد از اینکه او کل شب کار کرده است، تلاش می‌کند زودتر بیدار شود.",
+      "shortExplanation": {
+        "de": "In diesem Satz ist „aufzustehen“ richtig, weil „versuchen“ den zu-Infinitiv verlangt und bei trennbaren Verben das „zu“ zwischen Präfix und Stamm steht.",
+        "fa": "در این جمله «aufzustehen» درست است، چون «versuchen» zu + مصدر می‌خواهد و در افعال جدا شدنی «zu» بین پیشوند و ریشه قرار می‌گیرد."
+      },
+      "reason": "Inserted a temporal subordinate clause and used a separable verb to raise difficulty."
+    },
+    "daz-009": {
+      "id": "daz-009-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Trotz der hohen Preise auf dem Immobilienmarkt habe ich vor, ein großes Haus ___ .",
+      "options": [
+        "dass ich kaufe",
+        "kaufen",
+        "gekauft",
+        "zu kaufen"
+      ],
+      "correctIndex": 3,
+      "answer": "zu kaufen",
+      "translationFa": "با وجود قیمت‌های بالا در بازار املاک، قصد دارم یک خانه بزرگ بخرم.",
+      "shortExplanation": {
+        "de": "In diesem Satz ist „zu kaufen“ richtig, weil das Subjekt „ich“ in beiden Teilen identisch ist und nach „vorhaben“ der zu-Infinitiv folgt.",
+        "fa": "در این جمله «zu kaufen» درست است، چون فاعل هر دو بخش «ich» است و بعد از «vorhaben» باید zu + مصدر بیاید."
+      },
+      "reason": "Added a genitive prepositional phrase and a longer noun phrase to make the sentence more complex."
     }
   }
 }
