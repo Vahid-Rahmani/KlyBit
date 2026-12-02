@@ -500,6 +500,66 @@
         "fa": "«zu reisen» درست است چون فاعل در هر دو بخش جمله مشترک است."
       },
       "reason": "Added a temporal subordinate clause and past perfect context."
+    },
+    "daz-004": {
+      "id": "daz-004-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Trotz der wiederholten Ermahnung hat er vergessen, den wichtigen Brief an seinen Vorgesetzten ___ .",
+      "options": [
+        "zu senden",
+        "dass er sendet",
+        "senden",
+        "gesendet"
+      ],
+      "correctIndex": 0,
+      "answer": "zu senden",
+      "translationFa": "با وجود هشدارهای مکرر، او فراموش کرد که نامه مهم را به رئیس خود بفرستد.",
+      "shortExplanation": {
+        "de": "Der richtige Ausdruck ist „zu senden“, weil das Subjekt in beiden Teilsätzen „er“ ist.",
+        "fa": "عبارت درست «zu senden» است، چون فاعل در هر دو بخش «او» می‌باشد."
+      },
+      "reason": "Longer sentence with subordinate clause and less frequent noun 'Ermahnung' increases processing load."
+    },
+    "daz-005": {
+      "id": "daz-005-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Nachdem ich lange nicht mehr in der Stadt war, freue ich mich sehr, meinen alten Freund endlich wieder ___ .",
+      "options": [
+        "zu sehen",
+        "dass ich sehe",
+        "sehen",
+        "gesehen"
+      ],
+      "correctIndex": 0,
+      "answer": "zu sehen",
+      "translationFa": "از آنجا که مدتی طولانی در شهر نبوده‌ام، بسیار خوشحالم که در نهایت دوست قدیمی‌ام را دوباره ببینم.",
+      "shortExplanation": {
+        "de": "Die korrekte Form lautet „zu sehen“, da das Subjekt in beiden Teilsätzen „ich“ ist.",
+        "fa": "شکل صحیح «zu sehen» است، زیرا فاعل در هر دو بخش «من» می‌باشد."
+      },
+      "reason": "Added temporal subordinate clause and less common verb context raises difficulty."
+    },
+    "daz-006": {
+      "id": "daz-006-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Nach reiflicher Überlegung hat die Studentin beschlossen, ihre Masterarbeit in der kommenden Semesterpause intensiver ___ .",
+      "options": [
+        "zu bearbeiten",
+        "dass sie bearbeitet",
+        "bearbeiten",
+        "bearbeitet"
+      ],
+      "correctIndex": 0,
+      "answer": "zu bearbeiten",
+      "translationFa": "پس از تفکر عمیق، دانشجوی زن تصمیم گرفت پایان‌نامه کارشناسی ارشد خود را در تعطیلات ترم آینده به طور 집중‌تری تدوین کند.",
+      "shortExplanation": {
+        "de": "Richtig ist „zu bearbeiten“, weil das Subjekt in beiden Teilsätzen „die Studentin“ ist.",
+        "fa": "درست «zu bearbeiten» است، چون فاعل در هر دو بخش «دانشجوی زن» می‌باشد."
+      },
+      "reason": "Genitive construction, plural context, and low‑frequency noun 'Semesterpause' make the item harder."
     }
   }
 }
