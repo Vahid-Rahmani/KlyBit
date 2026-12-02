@@ -440,6 +440,66 @@
         "fa": "فرم درست auf dem است چون liegen مکان ثابت را نشان می‌دهد و داتیو لازم است."
       },
       "reason": "Complex noun phrase with adjectives and less common masculine noun 'Schreibtisch' makes it harder."
+    },
+    "daz-001": {
+      "id": "daz-001-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Obwohl ich wenig Zeit habe, hoffe ich, bald nach Berlin ___ .",
+      "options": [
+        "zu fahren",
+        "dass ich fahre",
+        "fahren",
+        "gefahren"
+      ],
+      "correctIndex": 0,
+      "answer": "zu fahren",
+      "translationFa": "با وجود اینکه وقت کمی دارم، امیدوارم به‌زودی به برلین بروم.",
+      "shortExplanation": {
+        "de": "Der zu-Infinitiv „zu fahren“ steht, weil das Subjekt in beiden Teilsätzen identisch ist.",
+        "fa": "«zu fahren» درست است چون فاعل هر دو بخش جمله یکی است."
+      },
+      "reason": "Added a concessive clause and longer sentence to increase processing load."
+    },
+    "daz-002": {
+      "id": "daz-002-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Trotz des starken Regens versucht sie, den letzten Bus ___ .",
+      "options": [
+        "zu erreichen",
+        "dass sie erreicht",
+        "erreichen",
+        "erreicht"
+      ],
+      "correctIndex": 0,
+      "answer": "zu erreichen",
+      "translationFa": "با وجود باران شدید، او تلاش می‌کند به آخرین اتوبوس برسد.",
+      "shortExplanation": {
+        "de": "Der zu-Infinitiv „zu erreichen“ ist richtig, da das Subjekt in beiden Teilen gleich bleibt.",
+        "fa": "«zu erreichen» درست است چون فاعل در هر دو قسمت یکسان است."
+      },
+      "reason": "Added a genitive prepositional phrase and a more complex noun phrase."
+    },
+    "daz-003": {
+      "id": "daz-003-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Nachdem wir die Flüge gebucht haben, planen wir, im Sommer ___ .",
+      "options": [
+        "zu reisen",
+        "dass wir reisen",
+        "reisen",
+        "gereist"
+      ],
+      "correctIndex": 0,
+      "answer": "zu reisen",
+      "translationFa": "پس از اینکه ما پروازها را رزرو کردیم، برنامه داریم تابستان سفر کنیم.",
+      "shortExplanation": {
+        "de": "Der zu-Infinitiv „zu reisen“ wird verwendet, weil das Subjekt in beiden Nebensätzen dasselbe ist.",
+        "fa": "«zu reisen» درست است چون فاعل در هر دو بخش جمله مشترک است."
+      },
+      "reason": "Added a temporal subordinate clause and past perfect context."
     }
   }
 }
