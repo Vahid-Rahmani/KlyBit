@@ -54,5 +54,13 @@
   "q:gen-024:x": "«Wohnung» اسم مؤنث است؛ در گنیتیو «der Wohnung» می‌آید.",
   "q:gen-025:x": "«Expertin» اسم مؤنث است؛ در گنیتیو «der Expertin» می‌آید.",
   "q:gen-026:x": "«Arbeitnehmer» در جمع است؛ در گنیتیو جمع مقاله «der» به کار می‌رود.",
-  "q:gen-027:x": "«Film» اسم مذکر است؛ در گنیتیو «des Films» می‌آید."
+  "q:gen-027:x": "«Film» اسم مذکر است؛ در گنیتیو «des Films» می‌آید.",
+  "q:gen-028:x": "در این جمله «des» درست است، چون «Problem» neutrum است و در گنیتیو «des Problems» می‌آید.",
+  "q:gen-029:x": "در این جمله «der» درست است، چون «Aufgabe» feminin است و در گنیتیو «der Aufgabe» می‌آید.",
+  "q:gen-030:x": "در این جمله «des» درست است، چون «Kaffee» maskulin است و در گنیتیو «des Kaffees» می‌آید.",
+  "q:gen-031:x": "در این جمله «des» درست است، چون حرف جر «wegen» گنیتیو می‌خواهد و «Sturm» maskulin است، بنابراین «des Sturms» می‌آید.",
+  "q:gen-032:x": "در این جمله «der» درست است، چون حرف جر «trotz» گنیتیو می‌خواهد و «Erkältung» feminin است، بنابراین «der Erkältung» می‌آید.",
+  "q:gen-033:x": "در این جمله «der» درست است، چون حرف جر «während» گنیتیو می‌خواهد و «Ferien» در جمع است، بنابراین «der Ferien» می‌آید.",
+  "q:gen-034:x": "در این جمله «einer» درست است، چون حرف جر «statt» گنیتیو می‌خواهد و «Antwort» feminin است، بنابراین «einer Antwort» می‌آید.",
+  "q:gen-035:x": "در این جمله «des» درست است، چون حرف جر «innerhalb» گنیتیو می‌خواهد و «Gebäude» neutrum است، بنابراین «des Gebäudes» می‌آید."
 }
