@@ -680,6 +680,66 @@
         "fa": "پس از «es ist sinnvoll» وقتی فاعل عمومی است، zu+مصدر می‌آید؛ تنها «zu lesen» مناسب است."
       },
       "reason": "Used a genitive prepositional phrase, a less frequent noun, and a generic subject to increase complexity."
+    },
+    "daz-013": {
+      "id": "daz-013-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Es lohnt sich für die meisten Studierenden, bereits vor Sonnenaufgang ___ .",
+      "options": [
+        "dass sie aufstehen",
+        "aufstehen",
+        "aufgestanden",
+        "aufzustehen"
+      ],
+      "correctIndex": 3,
+      "answer": "aufzustehen",
+      "translationFa": "برای اکثر دانشجویان ارزش دارد که حتی قبل از طلوع آفتاب بیدار شوند.",
+      "shortExplanation": {
+        "de": "Der Ausdruck „es lohnt sich“ verlangt einen zu‑Infinitiv, hier also „aufzustehen“.",
+        "fa": "عبارت «es lohnt sich» نیازمند zu‑Infinitiv است، بنابراین «aufzustehen» صحیح است."
+      },
+      "reason": "Longer sentence with a subordinate clause and plural subject increases syntactic load."
+    },
+    "daz-014": {
+      "id": "daz-014-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Trotz aller Vorbereitungen habe ich große Angst davor, bei der morgigen Prüfung ___ .",
+      "options": [
+        "zu scheitern",
+        "dass ich scheitere",
+        "scheitern",
+        "gescheitert"
+      ],
+      "correctIndex": 0,
+      "answer": "zu scheitern",
+      "translationFa": "با وجود تمام آمادگی‌ها، من ترس زیادی دارم که در امتحان فردا شکست بخورم.",
+      "shortExplanation": {
+        "de": "Nach „Angst haben davor“ folgt zwingend der zu‑Infinitiv „zu scheitern“.",
+        "fa": "پس از «Angst haben davor» باید zu‑Infinitiv بیاید، بنابراین «zu scheitern» درست است."
+      },
+      "reason": "Added concessive clause and genitive prepositional phrase raises difficulty."
+    },
+    "daz-015": {
+      "id": "daz-015-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Nach langem Überlegen entscheidet sich die erfahrene Managerin, das lukrative Angebot ___ .",
+      "options": [
+        "dass sie annimmt",
+        "anzunehmen",
+        "annehmen",
+        "angenommen"
+      ],
+      "correctIndex": 1,
+      "answer": "anzunehmen",
+      "translationFa": "پس از تفکر طولانی، مدیر ارشد تصمیم می‌گیرد پیشنهاد سودآور را بپذیرد.",
+      "shortExplanation": {
+        "de": "Das Verb „sich entscheiden“ erfordert den zu‑Infinitiv „anzunehmen“.",
+        "fa": "فعل «sich entscheiden» با zu‑Infinitivِ جداشدنی «anzunehmen» ادامه می‌یابد."
+      },
+      "reason": "Inserted a relative clause and a less frequent feminine noun to increase complexity."
     }
   }
 }
