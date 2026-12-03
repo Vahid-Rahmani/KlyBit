@@ -620,6 +620,66 @@
         "fa": "در این جمله «zu kaufen» درست است، چون فاعل هر دو بخش «ich» است و بعد از «vorhaben» باید zu + مصدر بیاید."
       },
       "reason": "Added a genitive prepositional phrase and a longer noun phrase to make the sentence more complex."
+    },
+    "daz-010": {
+      "id": "daz-010-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Trotz ihrer Angst vor Konfrontationen vermeidet die Managerin, den streitsüchtigen Kollegen während der Besprechung ___ .",
+      "options": [
+        "zu treffen",
+        "dass sie trifft",
+        "treffen",
+        "getroffen"
+      ],
+      "correctIndex": 0,
+      "answer": "zu treffen",
+      "translationFa": "با وجود ترس از مواجهه، مدیر از ملاقات همکارِ پرخاشگر در طول جلسه پرهیز می‌کند.",
+      "shortExplanation": {
+        "de": "Das Verb „vermeiden“ verlangt einen zu‑Infinitiv, wenn das Subjekt identisch bleibt; daher ist „zu treffen“ die einzige richtige Form.",
+        "fa": "فعل «vermeiden» وقتی فاعل یکسان بماند، با zu+مصدر می‌آید؛ بنابراین «zu treffen» تنها گزینه درست است."
+      },
+      "reason": "Added a concessive clause, a genitive noun phrase, and a less common noun to increase syntactic complexity."
+    },
+    "daz-011": {
+      "id": "daz-011-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Obwohl der Zug Verspätung hatte, schafften die Reisenden es dennoch, rechtzeitig am Bahnhof ___ .",
+      "options": [
+        "anzukommen",
+        "dass sie ankommen",
+        "ankommen",
+        "angekommen"
+      ],
+      "correctIndex": 0,
+      "answer": "anzukommen",
+      "translationFa": "با وجود تأخیر قطار، مسافران همچنان موفق شدند به‌وقت در ایستگاه برسند.",
+      "shortExplanation": {
+        "de": "„Schaffen es“ wird mit einem zu‑Infinitiv fortgesetzt; bei trennbaren Verben wie „ankommen“ wird das „zu“ zwischen Präfix und Stamm eingefügt, also „anzukommen“.",
+        "fa": "«Schaffen es» با zu+مصدر ادامه می‌یابد؛ در افعال جداشدنی مثل «ankommen» حرف «zu» بین پیشوند و ریشه قرار می‌گیرد، بنابراین «anzukommen» درست است."
+      },
+      "reason": "Inserted a subordinate concessive clause and a separable verb to raise difficulty."
+    },
+    "daz-012": {
+      "id": "daz-012-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Angesichts der komplexen Materie ist es für Studierende sinnvoll, die Fachliteratur regelmäßig ___ .",
+      "options": [
+        "zu lesen",
+        "dass sie lesen",
+        "lesen",
+        "gelesen"
+      ],
+      "correctIndex": 0,
+      "answer": "zu lesen",
+      "translationFa": "با توجه به موضوع پیچیده، برای دانشجویان منطقی است که مرتباً ادبیات تخصصی را بخوانند.",
+      "shortExplanation": {
+        "de": "Nach „es ist sinnvoll“ folgt bei allgemeinem Subjekt der zu‑Infinitiv; hier passt nur „zu lesen“.",
+        "fa": "پس از «es ist sinnvoll» وقتی فاعل عمومی است، zu+مصدر می‌آید؛ تنها «zu lesen» مناسب است."
+      },
+      "reason": "Used a genitive prepositional phrase, a less frequent noun, and a generic subject to increase complexity."
     }
   }
 }
