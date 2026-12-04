@@ -740,6 +740,66 @@
         "fa": "فعل «sich entscheiden» با zu‑Infinitivِ جداشدنی «anzunehmen» ادامه می‌یابد."
       },
       "reason": "Inserted a relative clause and a less frequent feminine noun to increase complexity."
+    },
+    "trv-001": {
+      "id": "trv-001-r1",
+      "level": "B1",
+      "difficulty": 3,
+      "prompt": "Obwohl ich sehr müde bin, ___ ich jeden Morgen um sechs Uhr auf.",
+      "options": [
+        "stehe",
+        "stehst",
+        "stehen",
+        "gestanden"
+      ],
+      "correctIndex": 0,
+      "answer": "stehe",
+      "translationFa": "با وجود اینکه خیلی خسته‌ام، من هر روز صبح ساعت شش بیدار می‌شوم.",
+      "shortExplanation": {
+        "de": "Im Nebensatz „Obwohl ich sehr müde bin“ steht das finite Verb am Ende, aber im Hauptsatz folgt „stehe“ auf Position zwei und das Präfix „auf“ am Satzende.",
+        "fa": "در جملهٔ فرعی «Obwohl ...» فعل در پایان می‌آید، اما در جملهٔ اصلی «stehe» در جایگاه دوم قرار می‌گیرد و پیشوند «auf» به پایان جمله می‌رود."
+      },
+      "reason": "Added subordinate clause and longer context, requiring correct verb position in main clause."
+    },
+    "trv-002": {
+      "id": "trv-002-r1",
+      "level": "B1",
+      "difficulty": 3,
+      "prompt": "Bitte ___ Sie die schwere Eichentür zu!",
+      "options": [
+        "machen",
+        "mach",
+        "machte",
+        "gemacht"
+      ],
+      "correctIndex": 0,
+      "answer": "machen",
+      "translationFa": "لطفاً درِ سنگینِ بلوط را ببندید!",
+      "shortExplanation": {
+        "de": "Im höflichen Imperativ steht „machen Sie … zu“; das finite Verb „machen“ steht auf Position eins, das Präfix „zu“ am Satzende.",
+        "fa": "در امر مؤدبانه «machen Sie … zu» فعل محدود «machen» در جایگاه اول قرار می‌گیرد و پیشوند «zu» به پایان جمله می‌رود."
+      },
+      "reason": "Added formal imperative with heavy noun, requiring correct verb form and position."
+    },
+    "trv-003": {
+      "id": "trv-003-r1",
+      "level": "B1",
+      "difficulty": 3,
+      "prompt": "Nachdem die Gruppe der Studenten die ganze Nacht gereist war, ___ wir morgen früh in Berlin an.",
+      "options": [
+        "kommen",
+        "komme",
+        "kommst",
+        "kommt"
+      ],
+      "correctIndex": 0,
+      "answer": "kommen",
+      "translationFa": "پس از اینکه گروه دانشجویان всю شب سفر کرده بود، ما فردا صبح زود در برلین می‌رسیم.",
+      "shortExplanation": {
+        "de": "Im Hauptsatz nach dem Nebensatz steht das finite Verb „kommen“ auf Position zwei, das Präfix „an“ wandert ans Satzende.",
+        "fa": "در جملهٔ اصلی پس از جملهٔ فرعی، فعل محدود «kommen» در جایگاه دوم قرار می‌گیرد و پیشوند «an» به پایان جمله می‌رود."
+      },
+      "reason": "Added subordinate clause with genitive plural noun phrase, increasing sentence complexity."
     }
   }
 }
