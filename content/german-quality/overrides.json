@@ -800,6 +800,66 @@
         "fa": "در جملهٔ اصلی پس از جملهٔ فرعی، فعل محدود «kommen» در جایگاه دوم قرار می‌گیرد و پیشوند «an» به پایان جمله می‌رود."
       },
       "reason": "Added subordinate clause with genitive plural noun phrase, increasing sentence complexity."
+    },
+    "vda-001": {
+      "id": "vda-001-r1",
+      "level": "B1",
+      "difficulty": 3,
+      "prompt": "Obwohl er sehr beschäftigt war, konnte er ___ trotzdem bei der komplizierten Aufgabe helfen?",
+      "options": [
+        "mich",
+        "ich",
+        "mein",
+        "mir"
+      ],
+      "correctIndex": 3,
+      "answer": "mir",
+      "translationFa": "اگرچه او بسیار مشغول بود، اما می‌توانست باز هم به من در انجام کار پیچیده کمک کند؟",
+      "shortExplanation": {
+        "de": "Das Verb „helfen“ verlangt den Dativ, daher ist das Pronomen „mir“ die einzig richtige Form.",
+        "fa": "فعل «helfen» داتیو می‌خواهد، بنابراین ضمیر «mir» تنها شکل درست است."
+      },
+      "reason": "Added subordinate clause and longer context, making case identification less obvious."
+    },
+    "vda-002": {
+      "id": "vda-002-r1",
+      "level": "B1",
+      "difficulty": 3,
+      "prompt": "Nachdem sie mir die Unterlagen zugeschickt hatte, dankte ich ___ herzlich für die prompte Unterstützung.",
+      "options": [
+        "ihr",
+        "sie",
+        "ihrer",
+        "ihre"
+      ],
+      "correctIndex": 0,
+      "answer": "ihr",
+      "translationFa": "پس از اینکه او اسناد را برای من ارسال کرد، من از او به خاطر پشتیبانی سریع تشکر کردم.",
+      "shortExplanation": {
+        "de": "Das Verb „danken“ steht mit Dativ, deshalb muss das Pronomen „ihr“ im Dativ stehen.",
+        "fa": "فعل «danken» با داتیو استفاده می‌شود، بنابراین ضمیر «ihr» باید در داتیو باشد."
+      },
+      "reason": "Embedded subordinate clause and shift of subject increase processing load."
+    },
+    "vda-003": {
+      "id": "vda-003-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Trotz des starken Regens folgte der treue Schäferhund ___ unermüdlich durch den matschigen Wald.",
+      "options": [
+        "ihren Besitzern",
+        "ihre Besitzer",
+        "ihrer Besitzer",
+        "ihres Besitzers"
+      ],
+      "correctIndex": 0,
+      "answer": "ihren Besitzern",
+      "translationFa": "با وجود باران شدید، سگ چرای وفادار به صاحبان خود به طور بی‌وقفه در جنگل گل‌آلود پیروی کرد.",
+      "shortExplanation": {
+        "de": "Das Verb „folgen“ verlangt den Dativ, daher ist die Pluralform „ihren Besitzern“ korrekt.",
+        "fa": "فعل «folgen» داتیو می‌خواهد، بنابراین فرم جمع «ihren Besitzern» درست است."
+      },
+      "reason": "Used plural dative noun phrase and genitive prepositional phrase, increasing morphological complexity."
     }
   }
 }
