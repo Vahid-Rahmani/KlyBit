@@ -495,8 +495,18 @@
   "q:b1-q-wechsel-c-w2:t": "The lamp stands on the table.",
   "q:b1-q-wechsel-c-w2:x": "The correct form is 'auf dem' because 'stehen' describes a static position (wo?), requiring the dative case with the two-way preposition 'auf'.",
   "q:b1-q-wechsel-c-w3:t": "We go into the kitchen.",
+  "q:b1-q-wechsel-c-w3:x": "The correct answer is in die in Wir gehen … Küche. Wechselpräpositionen take the dative for a static position (where?) and the accusative for motion toward a goal (where to?).",
+  "q:b1-q-wechsel-c-w4:t": "The cat sleeps on the sofa.",
+  "q:b1-q-wechsel-c-w4:x": "The correct answer is auf dem in Die Katze schläft … Sofa. Wechselpräpositionen take the dative for a static position (where?) and the accusative for motion toward a goal (where to?).",
+  "q:b1-q-wechsel-c-w5:t": "I hang the picture on the wall.",
+  "q:b1-q-wechsel-c-w5:x": "The correct answer is an die in Ich hänge das Bild … Wand. Wechselpräpositionen take the dative for a static position (where?) and the accusative for motion toward a goal (where to?).",
   "q:b1-q-wechsel-m-w14:t": "The children are playing in the garden.",
   "q:b1-q-wechsel-m-w14:x": "The correct sentence is 'Die Kinder spielen im Garten'; two-way prepositions use dative for location (wo?) and accusative for direction (wohin?).",
   "q:b1-q-wechsel-m-w15:t": "The children go into the garden.",
-  "q:b1-q-wechsel-m-w15:x": "The correct sentence is 'Die Kinder gehen in den Garten'; two-way prepositions take the accusative for movement toward a destination (wohin?)."
+  "q:b1-q-wechsel-m-w15:x": "The correct sentence is 'Die Kinder gehen in den Garten'; two-way prepositions take the accusative for movement toward a destination (wohin?).",
+  "q:b1-q-wechsel-m-w16:t": "He sits down on the chair.",
+  "q:b1-q-wechsel-m-w16:x": "The correct order is Er setzt sich auf den Stuhl. Wechselpräpositionen use the dative for a position (where?) and the accusative for movement toward a destination (where to?).",
+  "q:b1-q-wechsel-m-w17:t": "He sits on the chair.",
+  "q:b1-q-wechsel-m-w17:x": "The correct order is Er sitzt auf dem Stuhl. Wechselpräpositionen use the dative for a position (where?) and the accusative for movement toward a destination (where to?).",
+  "q:b1-q-wechsel-m-w25:t": "I hang the jacket in the closet."
 }
