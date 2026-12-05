@@ -860,6 +860,66 @@
         "fa": "فعل «folgen» داتیو می‌خواهد، بنابراین فرم جمع «ihren Besitzern» درست است."
       },
       "reason": "Used plural dative noun phrase and genitive prepositional phrase, increasing morphological complexity."
+    },
+    "vda-004": {
+      "id": "vda-004-r1",
+      "level": "B1",
+      "difficulty": 3,
+      "prompt": "Obwohl der alte Laptop kaputt ist, gehört der neue Computer ___.",
+      "options": [
+        "meine Cousine",
+        "meinen Cousine",
+        "meiner Cousine",
+        "meinem Cousine"
+      ],
+      "correctIndex": 2,
+      "answer": "meiner Cousine",
+      "translationFa": "اگرچه لپ‌تاپ قدیمی خراب است، کامپیوتر جدید متعلق به خواهرم است.",
+      "shortExplanation": {
+        "de": "Das Verb „gehören“ verlangt den Dativ, daher ist „meiner Cousine“ die richtige Form.",
+        "fa": "فعل «gehören» داتیو می‌خواهد، بنابراین «meiner Cousine» صحیح است."
+      },
+      "reason": "Longer sentence with subordinate clause and less common feminine noun 'Cousine'."
+    },
+    "vda-005": {
+      "id": "vda-005-r1",
+      "level": "B1",
+      "difficulty": 3,
+      "prompt": "Nachdem wir die Renovierung abgeschlossen haben, gefällt die modernisierte Wohnung ___ besonders gut.",
+      "options": [
+        "wir",
+        "unser",
+        "unsere",
+        "uns"
+      ],
+      "correctIndex": 3,
+      "answer": "uns",
+      "translationFa": "پس از اینکه ما نوسازی را تمام کردیم، آپارتمان نوسازی شده به ما به ویژه خوش می‌آید.",
+      "shortExplanation": {
+        "de": "Das Verb „gefallen“ steht mit Dativ, deshalb ist das Pronomen „uns“ richtig.",
+        "fa": "فعل «gefallen» با داتیو استفاده می‌شود، بنابراین ضمیر «uns» درست است."
+      },
+      "reason": "Complex sentence with temporal subordinate clause and plural context."
+    },
+    "vda-006": {
+      "id": "vda-006-r1",
+      "level": "B1",
+      "difficulty": 3,
+      "prompt": "Obwohl der Stoff sehr steif ist, passt der maßgeschneiderte Mantel ___ immer noch nicht richtig.",
+      "options": [
+        "mir",
+        "mich",
+        "ich",
+        "mein"
+      ],
+      "correctIndex": 0,
+      "answer": "mir",
+      "translationFa": "اگرچه پارچه بسیار سفت است، پالتو سفارشی هنوز به من به درستی نمی‌خورد.",
+      "shortExplanation": {
+        "de": "Das Verb „passen“ verlangt den Dativ, daher ist das Pronomen „mir“ die korrekte Form.",
+        "fa": "فعل «passen» داتیو می‌خواهد، بنابراین ضمیر «mir» صحیح است."
+      },
+      "reason": "Subordinate clause with adjective 'maßgeschneiderte' and less frequent noun 'Mantel'."
     }
   }
 }
