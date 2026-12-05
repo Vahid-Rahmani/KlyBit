@@ -175,6 +175,7 @@
   "l:komplexe-saetze:3:body": "A good complex sentence has a clear main statement. Check: who is the Subjekt? Which Verb belongs to which part? Which information is important? Shorten the sentence if it becomes confusing.",
   "l:komplexe-saetze:3:ex0": "In my opinion, daily writing is important, so I practice every day.",
   "l:komplexe-saetze:3:ex1": "Despite the difficulties, the goal remains clear.",
+  "l:komplexe-saetze:3:ex2": "I am writing to you because I need help.",
   "l:komplexe-saetze:3:title": "Clarity over long chains",
   "l:komplexe-saetze:intro": "Complex sentences link several statements with clear logic. For B1 writing, a clean main clause, suitable connectors, and a recognizable structure matter more than long nested sentences.",
   "l:konjunktiv:0:body": "The regular substitute form is würde + infinitive (e.g., ich würde kommen); haben, sein, and können have their own forms hätte, wäre, könnte. With modal verbs the infinitive moves to the end (e.g., ich könnte helfen).",
@@ -488,5 +489,14 @@
   "m:wechselpraepositionen:summary": "The nine two-way prepositions (in, an, auf, unter, über, vor, hinter, neben, zwischen) take the dative for location (Wo?) and the accusative for direction (Wohin?).",
   "m:wechselpraepositionen:title": "Two-way prepositions",
   "m:zeiten:summary": "The main German tenses are present, perfect, preterite, pluperfect, and future.",
-  "m:zeiten:title": "Verb Tenses"
+  "m:zeiten:title": "Verb Tenses",
+  "q:b1-q-wechsel-c-w1-r1:t": "Because the light isn't working, I put the old floor lamp on the heavy oak table.",
+  "q:b1-q-wechsel-c-w1-r1:x": "The correct form is 'auf den' because the preposition 'auf' indicates movement toward a goal, which requires the accusative case.",
+  "q:b1-q-wechsel-c-w2:t": "The lamp stands on the table.",
+  "q:b1-q-wechsel-c-w2:x": "The correct form is 'auf dem' because 'stehen' describes a static position (wo?), requiring the dative case with the two-way preposition 'auf'.",
+  "q:b1-q-wechsel-c-w3:t": "We go into the kitchen.",
+  "q:b1-q-wechsel-m-w14:t": "The children are playing in the garden.",
+  "q:b1-q-wechsel-m-w14:x": "The correct sentence is 'Die Kinder spielen im Garten'; two-way prepositions use dative for location (wo?) and accusative for direction (wohin?).",
+  "q:b1-q-wechsel-m-w15:t": "The children go into the garden.",
+  "q:b1-q-wechsel-m-w15:x": "The correct sentence is 'Die Kinder gehen in den Garten'; two-way prepositions take the accusative for movement toward a destination (wohin?)."
 }
