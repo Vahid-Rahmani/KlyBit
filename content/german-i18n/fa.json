@@ -13,6 +13,7 @@
   "q:b1-q-akkusativ-m-a23:x": "bis + آکوزاتیو؛ بعد از این حرف اضافه آکوزاتیو می‌آید.",
   "q:b1-q-akkusativ-m-a30:x": "«nichts gegen jemanden» یعنی هیچ مشکلی با کسی نداشتن؛ حرف اضافه «gegen» همیشه با آکوزاتیو به کار می‌رود.",
   "q:b1-q-akkusativ-m-a32:t": "او از میان شهر رانندگی می‌کند.",
+  "q:b1-q-dativ-akkusativ-c-c2:x": "Freundin مؤنث و در داتیو است؛ mein + داتیو مؤنث = meiner.",
   "q:b1-q-dativ-c-d25:t": "او تازه از پزشک آمده است.",
   "q:b1-q-dativ-c-d25:x": "von + dem = vom. حرف اضافه von با داتیو مبدأ (از طرف) را نشان می‌دهد.",
   "q:b1-q-dativ-c-d3:x": "seit با داتیو می‌آید و بازه‌ای از گذشته تا حال را نشان می‌دهد.",
@@ -96,5 +97,7 @@
   "q:gen-072:x": "در این جمله «Die Farbe des Hauses ist weiß.» درست است. «Haus» بی‌جنسی است و در گنیتیو «des Hauses» می‌آید.",
   "q:gen-073:x": "در این جمله «Das Ende des Films war traurig.» درست است. «Film» مذکر است و در گنیتیو «des Films» می‌آید.",
   "q:gen-074:x": "در این جمله «Die Meinung der Expertin ist wichtig.» درست است. «Expertin» مؤنث است و در گنیتیو «der Expertin» می‌آید.",
-  "q:gen-076:x": "در این جمله «Wegen des Sturms fährt kein Zug.» درست است. «wegen» با گنیتیو به کار می‌رود و «Sturm» مذکر است، پس «des Sturms»."
+  "q:gen-076:x": "در این جمله «Wegen des Sturms fährt kein Zug.» درست است. «wegen» با گنیتیو به کار می‌رود و «Sturm» مذکر است، پس «des Sturms».",
+  "q:gen-098:x": "در این جمله «Sie gedenken der Opfer.» درست است. فعل «gedenken» گنیتیو می‌خواهد؛ در جمع «der Opfer» می‌شود.",
+  "q:gen-099:x": "در این جمله «Meines Erachtens ist das richtig.» درست است. عبارت ثابت «meines Erachtens» در گنیتیو است."
 }
