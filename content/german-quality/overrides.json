@@ -960,6 +960,66 @@
         "fa": "فعل گوش دادن داتیو می‌خواهد، بنابراین ضمیر ihm اینجا درست است."
       },
       "reason": "Replaced the noun with a pronoun and added a concessive clause, increasing difficulty."
+    },
+    "b1-q-passiv-c-p12": {
+      "id": "b1-q-passiv-c-p12-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Falls ich an deiner Stelle ___ , hätte ich die Einladung zum Konzert angenommen.",
+      "options": [
+        "wäre",
+        "war",
+        "bin",
+        "wäre gewesen"
+      ],
+      "correctIndex": 0,
+      "answer": "wäre",
+      "translationFa": "اگر به جای تو بودم، دعوت به کنسرت را می‌پذیرفتم.",
+      "shortExplanation": {
+        "de": "Die richtige Form ist „wäre“, weil der Konjunktiv II einen irrealen Vergleich ausdrückt.",
+        "fa": "فرم درست «wäre» است، چون Konjunktiv II مقایسه‌ی غیرواقعی را نشان می‌دهد."
+      },
+      "reason": "Longer sentence with a subordinate clause and a less frequent noun phrase; distractors include indicative past, present, and pluperfect subjunctive."
+    },
+    "b1-q-passiv-c-p13": {
+      "id": "b1-q-passiv-c-p13-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Obwohl ich bereits viel zu tun habe, ___ ich gerne mehr Zeit für das Projekt.",
+      "options": [
+        "hätte",
+        "hatte",
+        "habe",
+        "würde haben"
+      ],
+      "correctIndex": 0,
+      "answer": "hätte",
+      "translationFa": "با وجود اینکه از قبل کارهای زیادی دارم، می‌خواستم وقت بیشتری برای پروژه داشته باشم.",
+      "shortExplanation": {
+        "de": "Die richtige Form ist „hätte“, weil der Konjunktiv II einen Wunsch im Kontrast zur Realität ausdrückt.",
+        "fa": "فرم درست «hätte» است، چون Konjunktiv II یک آرزو در تضاد با واقعیت را بیان می‌کند."
+      },
+      "reason": "Added a concessive clause and a genitive noun phrase; distractors include indicative past, present, and an incorrect modal construction."
+    },
+    "b1-q-passiv-c-p14": {
+      "id": "b1-q-passiv-c-p14-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Wenn ich an deiner Stelle wäre, ___ ich die schwierigen Vokabeln systematisch wiederholen.",
+      "options": [
+        "würde",
+        "werde",
+        "wurde",
+        "wäre"
+      ],
+      "correctIndex": 0,
+      "answer": "würde",
+      "translationFa": "اگر به جای تو بودم، واژگان سخت را به صورت سیستماتیک تکرار می‌کردم.",
+      "shortExplanation": {
+        "de": "Die richtige Form ist „würde“, weil der Konjunktiv II mit „würde“ + Infinitiv eine irrealen Handlungsfolge bildet.",
+        "fa": "فرم درست «würde» است، چون Konjunktiv II با «würde» + مصدر یک توالی عمل غیرواقعی می‌سازد."
+      },
+      "reason": "Embedded a conditional clause and a plural accusative object; distractors include future, past passive, and subjunctive of sein."
     }
   }
 }
