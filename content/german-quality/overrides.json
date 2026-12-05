@@ -920,6 +920,46 @@
         "fa": "فعل «passen» داتیو می‌خواهد، بنابراین ضمیر «mir» صحیح است."
       },
       "reason": "Subordinate clause with adjective 'maßgeschneiderte' and less frequent noun 'Mantel'."
+    },
+    "vda-008": {
+      "id": "vda-008-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Nachdem die Party zu Ende war, gratulierten die Verwandten dem Jubilar ___ noch einmal herzlich zum Geburtstag.",
+      "options": [
+        "ihn",
+        "er",
+        "ihm",
+        "sein"
+      ],
+      "correctIndex": 2,
+      "answer": "ihm",
+      "translationFa": "بعد از اینکه مهمانی به پایان رسید، خویشان به جوبیلار یک بار دیگر به مناسبت تولد به او تبریک گفتند.",
+      "shortExplanation": {
+        "de": "Das Verb gratulieren verlangt den Dativ, deshalb steht hier das Pronomen ihm.",
+        "fa": "فعل تبریک گفتن داتیو می‌خواهد، بنابراین ضمیر ihm اینجا درست است."
+      },
+      "reason": "Introduced a temporal subordinate clause and a dative noun phrase, requiring the learner to select the correct third‑person dative pronoun."
+    },
+    "vda-009": {
+      "id": "vda-009-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Obwohl der Vortrag lang war, musste ich ___ aufmerksam zuhören.",
+      "options": [
+        "ihn",
+        "er",
+        "ihm",
+        "sein"
+      ],
+      "correctIndex": 2,
+      "answer": "ihm",
+      "translationFa": "با وجود اینکه سخنرانی طولانی بود، باید به او به دقت گوش دهم.",
+      "shortExplanation": {
+        "de": "Das Verb zuhören verlangt den Dativ, daher ist das Pronomen ihm richtig.",
+        "fa": "فعل گوش دادن داتیو می‌خواهد، بنابراین ضمیر ihm اینجا درست است."
+      },
+      "reason": "Replaced the noun with a pronoun and added a concessive clause, increasing difficulty."
     }
   }
 }
