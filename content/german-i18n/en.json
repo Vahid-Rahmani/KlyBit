@@ -494,6 +494,11 @@
   "q:b1-q-wechsel-c-w1-r1:x": "The correct form is 'auf den' because the preposition 'auf' indicates movement toward a goal, which requires the accusative case.",
   "q:b1-q-wechsel-c-w10-r1:t": "After I read the heavy dictionary, I put it on the massive desk.",
   "q:b1-q-wechsel-c-w10-r1:x": "The correct form is \"auf den\" because the verb \"legen\" expresses a directional movement toward a goal, requiring the accusative case with the two-way preposition \"auf\".",
+  "q:b1-q-wechsel-c-w11-r1:t": "The old, forgotten book has been lying on the antique desk for years.",
+  "q:b1-q-wechsel-c-w11-r1:x": "The correct form is auf dem because liegen indicates a static location, requiring the dative case.",
+  "q:b1-q-wechsel-c-w12:t": "We hang the poster on the wall.",
+  "q:b1-q-wechsel-c-w12:x": "The correct answer is an die because hängen with a destination takes the accusative; Wechselpräpositionen use dative for position (where?) and accusative for motion toward a goal (where to?).",
+  "q:b1-q-wechsel-c-w13:t": "The poster hangs on the wall.",
   "q:b1-q-wechsel-c-w2:t": "The lamp stands on the table.",
   "q:b1-q-wechsel-c-w2:x": "The correct form is 'auf dem' because 'stehen' describes a static position (wo?), requiring the dative case with the two-way preposition 'auf'.",
   "q:b1-q-wechsel-c-w3:t": "We go into the kitchen.",
@@ -528,5 +533,10 @@
   "q:b1-q-wechsel-m-w28:x": "The correct order is \"Die Decke liegt auf dem Boden.\" The two-way preposition \"auf\" takes the dative case because \"liegen\" describes a static position (where?). Two-way prepositions use dative for position and accusative for movement toward a goal.",
   "q:b1-q-wechsel-m-w29:t": "He puts the bottle on the table.",
   "q:b1-q-wechsel-m-w29:x": "The correct order is \"Er stellt die Flasche auf den Tisch.\" The verb \"stellen\" indicates movement onto a surface, so the two-way preposition \"auf\" takes the accusative case. Two-way prepositions use dative for a static position and accusative for movement toward a goal.",
-  "q:b1-q-wechsel-m-w30:t": "The bottle stands on the table."
+  "q:b1-q-wechsel-m-w30:t": "The bottle stands on the table.",
+  "q:b1-q-wechsel-m-w30:x": "The correct order is: \"Die Flasche steht auf dem Tisch.\" Wechselpräpositionen take the dative for a static position (where?) and the accusative for motion toward a goal (where to?).",
+  "q:b1-q-wechsel-m-w31:t": "She sits down at the window.",
+  "q:b1-q-wechsel-m-w31:x": "The correct order is: \"Sie setzt sich ans Fenster.\" Wechselpräpositionen use the dative for a position (where?) and the accusative for motion toward a goal (where to?).",
+  "q:b1-q-wechsel-m-w32:t": "She is sitting at the window.",
+  "q:b1-q-wechsel-m-w32:x": "The correct order is: \"Sie sitzt am Fenster.\" Wechselpräpositionen take the dative for a static position (where?) and the accusative for motion toward a goal (where to?)."
 }
