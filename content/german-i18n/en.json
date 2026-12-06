@@ -500,6 +500,11 @@
   "q:b1-q-wechsel-c-w4:x": "The correct answer is auf dem in Die Katze schläft … Sofa. Wechselpräpositionen take the dative for a static position (where?) and the accusative for motion toward a goal (where to?).",
   "q:b1-q-wechsel-c-w5:t": "I hang the picture on the wall.",
   "q:b1-q-wechsel-c-w5:x": "The correct answer is an die in Ich hänge das Bild … Wand. Wechselpräpositionen take the dative for a static position (where?) and the accusative for motion toward a goal (where to?).",
+  "q:b1-q-wechsel-c-w6:t": "The picture hangs on the wall.",
+  "q:b1-q-wechsel-c-w6:x": "Because 'hängen' describes a fixed location, the two-way preposition 'an' uses the dative case (an der Wand).",
+  "q:b1-q-wechsel-c-w7:t": "The dog lies under the table.",
+  "q:b1-q-wechsel-c-w7:x": "Since 'liegen' indicates a static position, the two-way preposition 'unter' takes the dative case (unter dem Tisch).",
+  "q:b1-q-wechsel-c-w8:t": "We put the chairs under the table.",
   "q:b1-q-wechsel-m-w14:t": "The children are playing in the garden.",
   "q:b1-q-wechsel-m-w14:x": "The correct sentence is 'Die Kinder spielen im Garten'; two-way prepositions use dative for location (wo?) and accusative for direction (wohin?).",
   "q:b1-q-wechsel-m-w15:t": "The children go into the garden.",
@@ -508,5 +513,10 @@
   "q:b1-q-wechsel-m-w16:x": "The correct order is Er setzt sich auf den Stuhl. Wechselpräpositionen use the dative for a position (where?) and the accusative for movement toward a destination (where to?).",
   "q:b1-q-wechsel-m-w17:t": "He sits on the chair.",
   "q:b1-q-wechsel-m-w17:x": "The correct order is Er sitzt auf dem Stuhl. Wechselpräpositionen use the dative for a position (where?) and the accusative for movement toward a destination (where to?).",
-  "q:b1-q-wechsel-m-w25:t": "I hang the jacket in the closet."
+  "q:b1-q-wechsel-m-w25:t": "I hang the jacket in the closet.",
+  "q:b1-q-wechsel-m-w25:x": "Two-way prepositions take the dative case for a static position (where?) and the accusative case for movement toward a destination (where to?).",
+  "q:b1-q-wechsel-m-w26:t": "The jacket hangs in the wardrobe.",
+  "q:b1-q-wechsel-m-w26:x": "The contraction 'im' (in dem) shows the dative case, since the jacket is in a fixed position inside the wardrobe.",
+  "q:b1-q-wechsel-m-w27:t": "We put the blanket on the floor.",
+  "q:b1-q-wechsel-m-w27:x": "Because 'legen' expresses movement onto a surface, the two-way preposition 'auf' takes the accusative case (auf den Boden)."
 }
