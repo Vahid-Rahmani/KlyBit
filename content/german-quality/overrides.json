@@ -1140,6 +1140,46 @@
         "fa": "فرم «würde» درست است، چون كونجونكتيو II با «würde» آرزو غیر واقعی را نشان می‌دهد."
       },
       "reason": "Added conditional subordinate clause and contrast, increasing difficulty."
+    },
+    "b1-q-passiv-c-p6": {
+      "id": "b1-q-passiv-c-p6-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Es ___ sehr schön, wenn du morgen früh kommen könntest, damit wir gemeinsam frühstücken können.",
+      "options": [
+        "wäre",
+        "ist",
+        "war",
+        "wären"
+      ],
+      "correctIndex": 0,
+      "answer": "wäre",
+      "translationFa": "اگر تو فردا زود بیایی تا بتوانیم با هم صبحانه بخوریم، خیلی عالی خواهد بود.",
+      "shortExplanation": {
+        "de": "Der Konjunktiv II „wäre“ drückt einen höflichen Wunsch in einem Nebensatz aus.",
+        "fa": "در این جمله «wäre» برای بیان یک Wunsch مؤدبانه در یک جمله فرعی استفاده شده است."
+      },
+      "reason": "Longer sentence with subordinate clause and plural distractor 'wären'."
+    },
+    "b1-q-passiv-c-p8": {
+      "id": "b1-q-passiv-c-p8-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Könntest du mir bitte ___, die schweren Koffer in den dritten Stock zu tragen?",
+      "options": [
+        "hilfst",
+        "geholfen",
+        "helfen",
+        "halfst"
+      ],
+      "correctIndex": 2,
+      "answer": "helfen",
+      "translationFa": "می‌توانی لطفاً به من کمک کنی تا این کیف‌های سنگین را به طبقه سوم ببری؟",
+      "shortExplanation": {
+        "de": "Nach dem Modalverb „könntest“ steht der Infinitiv „helfen“ im Satz.",
+        "fa": "بعد از فعل مُدال «könntest» فعل اصلی به صورت مصدر «helfen» می‌آید."
+      },
+      "reason": "Added subordinate infinitive clause and more distractors."
     }
   }
 }
