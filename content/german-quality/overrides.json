@@ -1,4 +1,1185 @@
 {
-  "remove": {},
-  "replace": {}
+  "remove": {
+    "b1-q-dativ-c-g-d1": "Same structure and rule as b1-q-dativ-c-d31, only noun differs",
+    "b1-q-dativ-c-d36": "Same structure 'sprechen mit + Dativ' with different noun only",
+    "gen-075": "Same genitive attribute structure as gen-074 (noun‑noun genitive), only plural vs singular.",
+    "gen-081": "Same preposition+genitive structure as gen-077",
+    "gen-082": "Same preposition+genitive structure as gen-077",
+    "gen-083": "Same preposition+genitive structure as gen-077",
+    "gen-090": "Same genitive case pattern with 'des + noun' as gen-080",
+    "gen-093": "Same genitive case pattern with 'des + noun' as gen-080",
+    "gen-100": "Same genitive case pattern with 'des + noun' as gen-080",
+    "vda-073": "Same dative-accusative pronoun-noun order as vda-062",
+    "vda-098": "Same dative verb structure as vda-084; redundant practice of dative case with verb + dative object.",
+    "trv-090": "Same present‑tense separable verb structure as trv-088",
+    "trv-095": "Same perfect‑tense separable verb structure as trv-092",
+    "trv-097": "Same modal‑verb + infinitive separable verb structure as trv-094",
+    "trv-098": "Same present‑tense separable verb structure as trv-088",
+    "trv-099": "Same present‑tense separable verb structure as trv-088",
+    "daz-095": "Same dass-clause word order pattern as daz-080",
+    "b1-q-relativsatz-c-r35": "Same prepositional relative clause structure with 'in der' as the other item.",
+    "b1-q-schreiben-c-g-s10": "Same genitive preposition structure as the other item; 'anlässlich' is less frequent than 'wegen'."
+  },
+  "replace": {
+    "b1-q-adjektive-c-ad1": {
+      "id": "b1-q-adjektive-c-ad1-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Obwohl er oft müde ist, habe ich einen ___ Freund, der mir hilft.",
+      "options": [
+        "gute",
+        "guten",
+        "gutem",
+        "guter"
+      ],
+      "correctIndex": 1,
+      "answer": "guten",
+      "translationFa": "هرچند او اغلب خسته است، من یک دوست خوب دارم که به من کمک می‌کند.",
+      "shortExplanation": {
+        "de": "Die richtige Form ist guten, weil das Adjektiv nach dem unbestimmten Artikel im Akkusativ Maskulin -en erhält.",
+        "fa": "در آکوزاتیو مذکر بعد از یک артиکل نامعین، صفت پایان -en می‌گیرد."
+      },
+      "reason": "Added a subordinate clause and longer sentence context, increasing syntactic complexity."
+    },
+    "b1-q-adjektive-c-ad10": {
+      "id": "b1-q-adjektive-c-ad10-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Seitdem wir umgezogen sind, wohnen wir in ___ Haus, das einen großen Garten hat.",
+      "options": [
+        "einer großen",
+        "ein großes",
+        "einen großen",
+        "einem großen"
+      ],
+      "correctIndex": 3,
+      "answer": "einem großen",
+      "translationFa": "از زمانی که ما نقل مکان کردیم، ما در یک خانه بزرگ زندگی می‌کنیم که یک باغ وسیع دارد.",
+      "shortExplanation": {
+        "de": "Die richtige Form ist einem großen, weil nach der Präposition in mit Dativ das Adjektiv im Neutrum die Endung -en trägt.",
+        "fa": "بعد از حرف اضافه in در داتیو خنثی، صفت با پایان -en ظاهر می‌شود."
+      },
+      "reason": "Extended with a temporal clause and a relative clause, requiring correct dative adjective ending in a longer context."
+    },
+    "b1-q-adjektive-c-ad11": {
+      "id": "b1-q-adjektive-c-ad11-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Obwohl er erst seit kurzem hier ist, gilt er als ein ___ Schüler, der alle Aufgaben löst.",
+      "options": [
+        "guter",
+        "gute",
+        "guten",
+        "gutem"
+      ],
+      "correctIndex": 0,
+      "answer": "guter",
+      "translationFa": "هرچند او از مدتی کوتاه اینجاست، او به عنوان یک دانش‌آموز خوب شناخته می‌شود که تمام وظایف را حل می‌کند.",
+      "shortExplanation": {
+        "de": "Die richtige Form ist guter, weil nach dem unbestimmten Artikel im Nominativ Maskulin das Adjektiv die Endung -er bekommt.",
+        "fa": "در فاعلی مذکر بعد از یک артиکل نامعین، صفت پایان -er می‌گیرد."
+      },
+      "reason": "Included a concessive clause and a relative clause, making the nominative adjective ending less obvious."
+    },
+    "b1-q-akkusativ-c-a1": {
+      "id": "b1-q-akkusativ-c-a1-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Weil er seinen Großvater sehr mag, kauft er ein Geschenk ___ Großvater.",
+      "options": [
+        "für meinen",
+        "für mein",
+        "für meinem",
+        "für meiner"
+      ],
+      "correctIndex": 0,
+      "answer": "für meinen",
+      "translationFa": "چون او پدربزرگش را خیلی دوست دارد، او یک هدیه برای پدربزرگ می‌خرد.",
+      "shortExplanation": {
+        "de": "Die richtige Lösung ist „für meinen“, weil nach der Präposition „für“ der Akkusativ steht.",
+        "fa": "پاسخ درست «für meinen» است، چون بعد از حرف اضافه «für» حالت مفعولی (آکوزاتیو) می‌آید."
+      },
+      "reason": "Longer sentence with subordinate clause and less frequent noun 'Großvater' increases processing load."
+    },
+    "b1-q-akkusativ-c-a10": {
+      "id": "b1-q-akkusativ-c-a10-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Obwohl der Verkehr dicht ist, fahren wir ___ die Innenstadt.",
+      "options": [
+        "durch",
+        "für",
+        "gegen",
+        "ohne"
+      ],
+      "correctIndex": 0,
+      "answer": "durch",
+      "translationFa": "با وجود اینکه ترافیک متراکم است، ما از میان مرکز شهر می‌گذریم.",
+      "shortExplanation": {
+        "de": "Die richtige Präposition ist „durch“, da sie eine Bewegung durch einen Raum ausdrückt und den Akkusativ verlangt.",
+        "fa": "پاسخ درست «durch» است، چون این حرف اضافه حرکت از میان را نشان می‌دهد و آکوزاتیو می‌خواهد."
+      },
+      "reason": "Added subordinate clause and less common noun 'Innenstadt' raises difficulty."
+    },
+    "b1-q-akkusativ-c-a11": {
+      "id": "b1-q-akkusativ-c-a11-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Weil er vergesslich ist, kommt er ___ seinen Regenschirm.",
+      "options": [
+        "ohne",
+        "mit",
+        "für",
+        "gegen"
+      ],
+      "correctIndex": 0,
+      "answer": "ohne",
+      "translationFa": "چون او فراموشکار است، او بدون چترش می‌آید.",
+      "shortExplanation": {
+        "de": "Das richtige Wort ist „ohne“, weil es das Fehlen eines Gegenstands anzeigt und den Akkusativ regiert.",
+        "fa": "کلمه درست «ohne» است، چون عدم داشتن چیزی را نشان می‌دهد و آکوزاتیو می‌خواهد."
+      },
+      "reason": "Subordinate clause and abstract adjective 'vergesslich' increase cognitive load."
+    },
+    "b1-q-dativ-akkusativ-c-c1": {
+      "id": "b1-q-dativ-akkusativ-c-c1-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Der erfahrene Lehrer, der seit Jahren an der Schule unterrichtet, erklärt ___ Schülern die komplexe Regel.",
+      "options": [
+        "den",
+        "der",
+        "dem",
+        "die"
+      ],
+      "correctIndex": 0,
+      "answer": "den",
+      "translationFa": "معلم با تجربه، که سال‌هاست در مدرسه تدریس می‌کند، قاعده‌ی پیچیده را به دانش‌آموزان توضیح می‌دهد.",
+      "shortExplanation": {
+        "de": "Der richtige Artikel ist „den“, weil „Schülern“ im Dativ Plural steht und der Lehrer die Regel den Schülern erklärt.",
+        "fa": "«den» صحیح است چون «Schülern» در داتیو جمع قرار دارد."
+      },
+      "reason": "Longer sentence with relative clause and plural dative noun increases difficulty."
+    },
+    "b1-q-dativ-akkusativ-c-c10": {
+      "id": "b1-q-dativ-akkusativ-c-c10-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Obwohl ich sehr beschäftigt war, danke ich ___ herzlich für die schnelle Hilfe.",
+      "options": [
+        "dich",
+        "du",
+        "dir",
+        "deiner"
+      ],
+      "correctIndex": 2,
+      "answer": "dir",
+      "translationFa": "هرچند من بسیار مشغول بودم، از تو به‌خاطر کمک سریع صمیمانه تشکر می‌کنم.",
+      "shortExplanation": {
+        "de": "Das richtige Pronomen ist „dir“, weil „danken“ den Dativ verlangt und ich mich für die Hilfe bedanke.",
+        "fa": "ضمیر صحیح «dir» است چون فعل «danken» داتیو می‌خواهد."
+      },
+      "reason": "Subordinate clause and added adverb increase complexity."
+    },
+    "b1-q-dativ-akkusativ-c-c11": {
+      "id": "b1-q-dativ-akkusativ-c-c11-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Trotz der vielen Reparaturen gehört das alte Fahrrad meines Bruders ___ seit Jahren.",
+      "options": [
+        "mich",
+        "mir",
+        "ich",
+        "meiner"
+      ],
+      "correctIndex": 1,
+      "answer": "mir",
+      "translationFa": "با وجود تعمیرات زیاد، دوچرخه‌ی قدیمی برادر من از سال‌ها پیش مال من است.",
+      "shortExplanation": {
+        "de": "Das richtige Pronomen ist „mir“, weil „gehören“ den Dativ regiert und das Fahrrad mir gehört.",
+        "fa": "ضمیر صحیح «mir» است چون فعل «gehören» داتیو می‌خواهد."
+      },
+      "reason": "Added genitive phrase and temporal adverb increase difficulty."
+    },
+    "b1-q-modalverben-c-g-m1": {
+      "id": "b1-q-modalverben-c-g-m1-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Obwohl du gestern spät ins Bett gegangen bist, ___ du heute früh aufstehen.",
+      "options": [
+        "musst",
+        "muss",
+        "müssen",
+        "müsst"
+      ],
+      "correctIndex": 0,
+      "answer": "musst",
+      "translationFa": "اگرچه تو دیروز دیر به خواب رفتی، تو باید امروز زود بیدار شوی.",
+      "shortExplanation": {
+        "de": "Das richtige Modalverb ist „musst“, weil das Subjekt „du“ die zweite Person Singular erfordert und das Verb an zweiter Stelle steht.",
+        "fa": "فعل مُدال برای du باید musst باشد، چون فاعل شخص دوم مفرد است."
+      },
+      "reason": "Added subordinate clause and longer sentence, making subject-verb agreement less obvious."
+    },
+    "b1-q-modalverben-c-m1": {
+      "id": "b1-q-modalverben-c-m1-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Weil der Zug Verspätung hat, ___ wir morgen früher aufstehen, um den Anschluss zu schaffen.",
+      "options": [
+        "müssen",
+        "muss",
+        "musst",
+        "müsst"
+      ],
+      "correctIndex": 0,
+      "answer": "müssen",
+      "translationFa": "چون قطار دیر کرده است، ما باید فردا زودتر بیدار شویم تا ارتباط را برقرار کنیم.",
+      "shortExplanation": {
+        "de": "Das richtige Modalverb ist „müssen“, weil das Subjekt „wir“ die erste Person Plural erfordert und das Verb an zweiter Stelle steht.",
+        "fa": "برای فاعل wir شکل درست müssen است، چون شخص اول جمع است."
+      },
+      "reason": "Added causal subordinate clause and longer sentence, requiring correct verb position."
+    },
+    "b1-q-modalverben-c-m10": {
+      "id": "b1-q-modalverben-c-m10-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Obwohl das Schild deutlich sichtbar ist, ___ du hier nicht parken, weil es eine Feuerwehrzufahrt ist.",
+      "options": [
+        "darfst",
+        "darf",
+        "dürfen",
+        "dürft"
+      ],
+      "correctIndex": 0,
+      "answer": "darfst",
+      "translationFa": "اگرچه تابلو به وضوح دیده می‌شود، تو اینجا اجازه پارک کردن نداری، چون این راه آتشی‌نشانی است.",
+      "shortExplanation": {
+        "de": "Die korrekte Form ist „darfst“, da das Subjekt „du“ die zweite Person Singular verlangt und das Modalverb an zweiter Position steht.",
+        "fa": "برای du شکل درست darfst است، چون شخص دوم مفرد است."
+      },
+      "reason": "Added concessive clause and longer context, making the modal verb less obvious."
+    },
+    "b1-q-passiv-c-g-p1": {
+      "id": "b1-q-passiv-c-g-p1-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Die morgige Klausur, die der Professor bereits angekündigt hat, ___ morgen korrigiert.",
+      "options": [
+        "wird",
+        "werden",
+        "wurde",
+        "ist"
+      ],
+      "correctIndex": 0,
+      "answer": "wird",
+      "translationFa": "آزمون فردا، که استاد قبلاً اعلام کرده، فردا تصحیح می‌شود.",
+      "shortExplanation": {
+        "de": "Im Passiv Präsens steht das Hilfsverb wird vor dem Partizip II korrigiert.",
+        "fa": "در حالت مجهول حال، فعل کمکی wird با فاعل مفرد به کار می‌رود."
+      },
+      "reason": "Added a relative clause and the less frequent noun \"Klausur\" to increase sentence complexity."
+    },
+    "b1-q-passiv-c-g-p12": {
+      "id": "b1-q-passiv-c-g-p12-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Die umfangreichen Testergebnisse, die gestern ausgewertet wurden, ___ morgen veröffentlicht.",
+      "options": [
+        "werden",
+        "wird",
+        "wurden",
+        "sind"
+      ],
+      "correctIndex": 0,
+      "answer": "werden",
+      "translationFa": "نتایج گسترده آزمون، که دیروز ارزیابی شدند، فردا منتشر می‌شوند.",
+      "shortExplanation": {
+        "de": "Im Passiv Präsens Plural wird das Hilfsverb werden vor dem Partizip II veröffentlicht verwendet.",
+        "fa": "در مجهول حال جمع، فعل کمکی werden به کار می‌رود."
+      },
+      "reason": "Inserted a relative clause and a plural noun phrase to make the subject less obvious."
+    },
+    "b1-q-passiv-c-g-p5": {
+      "id": "b1-q-passiv-c-g-p5-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Das mehrgängige Menü, das der Koch soeben zubereitet hat, ___ gerade serviert.",
+      "options": [
+        "wird",
+        "werden",
+        "wurde",
+        "ist"
+      ],
+      "correctIndex": 0,
+      "answer": "wird",
+      "translationFa": "منوی چند‌مرحله‌ای، که آشپز تازه تهیه کرده، همین الان سرو می‌شود.",
+      "shortExplanation": {
+        "de": "Im Passiv Präsens Singular steht das Hilfsverb wird vor dem Partizip II serviert.",
+        "fa": "در مجهول حال مفرد، فعل کمکی wird استفاده می‌شود."
+      },
+      "reason": "Added a subordinate clause and the less common noun \"Menü\" to raise difficulty."
+    },
+    "b1-q-relativsatz-c-r1": {
+      "id": "b1-q-relativsatz-c-r1-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Das ist der Mann, ___ ich gestern beim Spaziergang im Park gesehen habe.",
+      "options": [
+        "der",
+        "dem",
+        "den",
+        "dessen"
+      ],
+      "correctIndex": 2,
+      "answer": "den",
+      "translationFa": "این همان مردی است که دیروز در حین قدم‌زدن در پارک دیده‌ام.",
+      "shortExplanation": {
+        "de": "Das Relativpronomen muss im Akkusativ stehen, daher ist „den“ die richtige Form.",
+        "fa": "ضمیر موصولی باید در حالت مفعول (اکوزاتیو) باشد؛ بنابراین «den» صحیح است."
+      },
+      "reason": "Longer sentence with subordinate temporal clause and less frequent verb phrase."
+    },
+    "b1-q-relativsatz-c-r10": {
+      "id": "b1-q-relativsatz-c-r10-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Das Tier, ___ Fell nach dem Regen nass ist, zittert.",
+      "options": [
+        "denen",
+        "der",
+        "dessen",
+        "dem"
+      ],
+      "correctIndex": 2,
+      "answer": "dessen",
+      "translationFa": "حیوانی که پوستش بعد از باران خیس است، می‌لرزد.",
+      "shortExplanation": {
+        "de": "Im Genitiv zeigt das Relativpronomen Besitz an, deshalb passt „dessen“ zum Neutrum „Tier“.",
+        "fa": "در حالت ملکی (جنیتی) ضمیر موصولی «dessen» برای اسم مذکر/مخنث «Tier» استفاده می‌شود."
+      },
+      "reason": "Less frequent noun 'Tier' and added prepositional phrase 'nach dem Regen'."
+    },
+    "b1-q-relativsatz-c-r11": {
+      "id": "b1-q-relativsatz-c-r11-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Die Stadt, ___ ich vor vielen Jahren geboren bin, ist klein.",
+      "options": [
+        "in die",
+        "in der",
+        "in dem",
+        "in den"
+      ],
+      "correctIndex": 1,
+      "answer": "in der",
+      "translationFa": "شهری که من سال‌ها پیش در آن متولد شده‌ام، کوچک است.",
+      "shortExplanation": {
+        "de": "Die Präposition „in“ verlangt hier den Dativ, daher ist „in der“ die korrekte Form.",
+        "fa": "حرف اضافه «in» با حالت داتیو (مکان سکون) به کار می‌رود؛ بنابراین «in der» درست است."
+      },
+      "reason": "Added temporal subordinate clause 'vor vielen Jahren' and longer context."
+    },
+    "b1-q-wechsel-c-w1": {
+      "id": "b1-q-wechsel-c-w1-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Weil das Licht nicht funktioniert, stelle ich die alte Stehlampe ___ schweren Eichentisch.",
+      "options": [
+        "auf dem",
+        "auf den",
+        "auf der",
+        "auf die"
+      ],
+      "correctIndex": 1,
+      "answer": "auf den",
+      "translationFa": "چون چراغ کار نمی‌کند، من چراغ قدیمی ایستاده را روی میز بلوط سنگین می‌گذارم.",
+      "shortExplanation": {
+        "de": "Die richtige Form ist auf den, weil die Präposition auf eine Bewegung zum Ziel anzeigt.",
+        "fa": "فرم درست auf den است چون پیشوند auf حرکت به مقصد را نشان می‌دهد."
+      },
+      "reason": "Longer sentence with subordinate clause and less common masculine noun 'Eichentisch' increases difficulty."
+    },
+    "b1-q-wechsel-c-w10": {
+      "id": "b1-q-wechsel-c-w10-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Nachdem ich das schwere Lexikon gelesen habe, lege ich es ___ massiven Schreibtisch.",
+      "options": [
+        "auf dem",
+        "auf den",
+        "auf der",
+        "auf die"
+      ],
+      "correctIndex": 1,
+      "answer": "auf den",
+      "translationFa": "بعد از اینکه واژه‌نامه سنگین را خواندم، آن را روی میز تحریر سنگین می‌گذارم.",
+      "shortExplanation": {
+        "de": "Die richtige Form ist auf den, da das Verb legen eine Richtungsbewegung zum Ziel ausdrückt.",
+        "fa": "فرم درست auf den است چون فعل legen حرکت به سمت مقصد را بیان می‌کند."
+      },
+      "reason": "Subordinate clause and less frequent masculine noun 'Schreibtisch' raise difficulty."
+    },
+    "b1-q-wechsel-c-w11": {
+      "id": "b1-q-wechsel-c-w11-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Das alte, vergessene Buch liegt seit Jahren ___ antiken Schreibtisch.",
+      "options": [
+        "auf dem",
+        "auf den",
+        "auf der",
+        "auf die"
+      ],
+      "correctIndex": 0,
+      "answer": "auf dem",
+      "translationFa": "کتاب قدیمی و فراموش‌شده سال‌ها روی میز تحریر کهنه قرار دارد.",
+      "shortExplanation": {
+        "de": "Die richtige Form ist auf dem, weil liegen einen statischen Ort angibt und der Dativ erforderlich ist.",
+        "fa": "فرم درست auf dem است چون liegen مکان ثابت را نشان می‌دهد و داتیو لازم است."
+      },
+      "reason": "Complex noun phrase with adjectives and less common masculine noun 'Schreibtisch' makes it harder."
+    },
+    "daz-001": {
+      "id": "daz-001-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Obwohl ich wenig Zeit habe, hoffe ich, bald nach Berlin ___ .",
+      "options": [
+        "zu fahren",
+        "dass ich fahre",
+        "fahren",
+        "gefahren"
+      ],
+      "correctIndex": 0,
+      "answer": "zu fahren",
+      "translationFa": "با وجود اینکه وقت کمی دارم، امیدوارم به‌زودی به برلین بروم.",
+      "shortExplanation": {
+        "de": "Der zu-Infinitiv „zu fahren“ steht, weil das Subjekt in beiden Teilsätzen identisch ist.",
+        "fa": "«zu fahren» درست است چون فاعل هر دو بخش جمله یکی است."
+      },
+      "reason": "Added a concessive clause and longer sentence to increase processing load."
+    },
+    "daz-002": {
+      "id": "daz-002-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Trotz des starken Regens versucht sie, den letzten Bus ___ .",
+      "options": [
+        "zu erreichen",
+        "dass sie erreicht",
+        "erreichen",
+        "erreicht"
+      ],
+      "correctIndex": 0,
+      "answer": "zu erreichen",
+      "translationFa": "با وجود باران شدید، او تلاش می‌کند به آخرین اتوبوس برسد.",
+      "shortExplanation": {
+        "de": "Der zu-Infinitiv „zu erreichen“ ist richtig, da das Subjekt in beiden Teilen gleich bleibt.",
+        "fa": "«zu erreichen» درست است چون فاعل در هر دو قسمت یکسان است."
+      },
+      "reason": "Added a genitive prepositional phrase and a more complex noun phrase."
+    },
+    "daz-003": {
+      "id": "daz-003-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Nachdem wir die Flüge gebucht haben, planen wir, im Sommer ___ .",
+      "options": [
+        "zu reisen",
+        "dass wir reisen",
+        "reisen",
+        "gereist"
+      ],
+      "correctIndex": 0,
+      "answer": "zu reisen",
+      "translationFa": "پس از اینکه ما پروازها را رزرو کردیم، برنامه داریم تابستان سفر کنیم.",
+      "shortExplanation": {
+        "de": "Der zu-Infinitiv „zu reisen“ wird verwendet, weil das Subjekt in beiden Nebensätzen dasselbe ist.",
+        "fa": "«zu reisen» درست است چون فاعل در هر دو بخش جمله مشترک است."
+      },
+      "reason": "Added a temporal subordinate clause and past perfect context."
+    },
+    "daz-004": {
+      "id": "daz-004-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Trotz der wiederholten Ermahnung hat er vergessen, den wichtigen Brief an seinen Vorgesetzten ___ .",
+      "options": [
+        "zu senden",
+        "dass er sendet",
+        "senden",
+        "gesendet"
+      ],
+      "correctIndex": 0,
+      "answer": "zu senden",
+      "translationFa": "با وجود هشدارهای مکرر، او فراموش کرد که نامه مهم را به رئیس خود بفرستد.",
+      "shortExplanation": {
+        "de": "Der richtige Ausdruck ist „zu senden“, weil das Subjekt in beiden Teilsätzen „er“ ist.",
+        "fa": "عبارت درست «zu senden» است، چون فاعل در هر دو بخش «او» می‌باشد."
+      },
+      "reason": "Longer sentence with subordinate clause and less frequent noun 'Ermahnung' increases processing load."
+    },
+    "daz-005": {
+      "id": "daz-005-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Nachdem ich lange nicht mehr in der Stadt war, freue ich mich sehr, meinen alten Freund endlich wieder ___ .",
+      "options": [
+        "zu sehen",
+        "dass ich sehe",
+        "sehen",
+        "gesehen"
+      ],
+      "correctIndex": 0,
+      "answer": "zu sehen",
+      "translationFa": "از آنجا که مدتی طولانی در شهر نبوده‌ام، بسیار خوشحالم که در نهایت دوست قدیمی‌ام را دوباره ببینم.",
+      "shortExplanation": {
+        "de": "Die korrekte Form lautet „zu sehen“, da das Subjekt in beiden Teilsätzen „ich“ ist.",
+        "fa": "شکل صحیح «zu sehen» است، زیرا فاعل در هر دو بخش «من» می‌باشد."
+      },
+      "reason": "Added temporal subordinate clause and less common verb context raises difficulty."
+    },
+    "daz-006": {
+      "id": "daz-006-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Nach reiflicher Überlegung hat die Studentin beschlossen, ihre Masterarbeit in der kommenden Semesterpause intensiver ___ .",
+      "options": [
+        "zu bearbeiten",
+        "dass sie bearbeitet",
+        "bearbeiten",
+        "bearbeitet"
+      ],
+      "correctIndex": 0,
+      "answer": "zu bearbeiten",
+      "translationFa": "پس از تفکر عمیق، دانشجوی زن تصمیم گرفت پایان‌نامه کارشناسی ارشد خود را در تعطیلات ترم آینده به طور 집중‌تری تدوین کند.",
+      "shortExplanation": {
+        "de": "Richtig ist „zu bearbeiten“, weil das Subjekt in beiden Teilsätzen „die Studentin“ ist.",
+        "fa": "درست «zu bearbeiten» است، چون فاعل در هر دو بخش «دانشجوی زن» می‌باشد."
+      },
+      "reason": "Genitive construction, plural context, and low‑frequency noun 'Semesterpause' make the item harder."
+    },
+    "daz-007": {
+      "id": "daz-007-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Obwohl wir uns gut vorbereitet haben, hoffen wir, die schwierige Prüfung ___ .",
+      "options": [
+        "dass wir bestehen",
+        "zu bestehen",
+        "bestehen",
+        "bestanden"
+      ],
+      "correctIndex": 1,
+      "answer": "zu bestehen",
+      "translationFa": "با وجود اینکه ما به خوبی آماده‌작업 کرده‌ایم، امیدواریم در آزمون سخت قبول شویم.",
+      "shortExplanation": {
+        "de": "In diesem Satz ist „zu bestehen“ richtig, weil das Subjekt „wir“ in beiden Teilen gleich bleibt und nach „hoffen“ der zu-Infinitiv steht.",
+        "fa": "در این جمله «zu bestehen» درست است، چون فاعل هر دو بخش «wir» است و بعد از «hoffen» باید zu + مصدر بیاید."
+      },
+      "reason": "Added a concessive subordinate clause and a less frequent adjective to increase sentence length and cognitive load."
+    },
+    "daz-008": {
+      "id": "daz-008-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Nachdem er den ganzen Abend gearbeitet hat, versucht er, früher ___ .",
+      "options": [
+        "dass er aufsteht",
+        "aufstehen",
+        "aufzustehen",
+        "aufgestanden"
+      ],
+      "correctIndex": 2,
+      "answer": "aufzustehen",
+      "translationFa": "بعد از اینکه او کل شب کار کرده است، تلاش می‌کند زودتر بیدار شود.",
+      "shortExplanation": {
+        "de": "In diesem Satz ist „aufzustehen“ richtig, weil „versuchen“ den zu-Infinitiv verlangt und bei trennbaren Verben das „zu“ zwischen Präfix und Stamm steht.",
+        "fa": "در این جمله «aufzustehen» درست است، چون «versuchen» zu + مصدر می‌خواهد و در افعال جدا شدنی «zu» بین پیشوند و ریشه قرار می‌گیرد."
+      },
+      "reason": "Inserted a temporal subordinate clause and used a separable verb to raise difficulty."
+    },
+    "daz-009": {
+      "id": "daz-009-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Trotz der hohen Preise auf dem Immobilienmarkt habe ich vor, ein großes Haus ___ .",
+      "options": [
+        "dass ich kaufe",
+        "kaufen",
+        "gekauft",
+        "zu kaufen"
+      ],
+      "correctIndex": 3,
+      "answer": "zu kaufen",
+      "translationFa": "با وجود قیمت‌های بالا در بازار املاک، قصد دارم یک خانه بزرگ بخرم.",
+      "shortExplanation": {
+        "de": "In diesem Satz ist „zu kaufen“ richtig, weil das Subjekt „ich“ in beiden Teilen identisch ist und nach „vorhaben“ der zu-Infinitiv folgt.",
+        "fa": "در این جمله «zu kaufen» درست است، چون فاعل هر دو بخش «ich» است و بعد از «vorhaben» باید zu + مصدر بیاید."
+      },
+      "reason": "Added a genitive prepositional phrase and a longer noun phrase to make the sentence more complex."
+    },
+    "daz-010": {
+      "id": "daz-010-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Trotz ihrer Angst vor Konfrontationen vermeidet die Managerin, den streitsüchtigen Kollegen während der Besprechung ___ .",
+      "options": [
+        "zu treffen",
+        "dass sie trifft",
+        "treffen",
+        "getroffen"
+      ],
+      "correctIndex": 0,
+      "answer": "zu treffen",
+      "translationFa": "با وجود ترس از مواجهه، مدیر از ملاقات همکارِ پرخاشگر در طول جلسه پرهیز می‌کند.",
+      "shortExplanation": {
+        "de": "Das Verb „vermeiden“ verlangt einen zu‑Infinitiv, wenn das Subjekt identisch bleibt; daher ist „zu treffen“ die einzige richtige Form.",
+        "fa": "فعل «vermeiden» وقتی فاعل یکسان بماند، با zu+مصدر می‌آید؛ بنابراین «zu treffen» تنها گزینه درست است."
+      },
+      "reason": "Added a concessive clause, a genitive noun phrase, and a less common noun to increase syntactic complexity."
+    },
+    "daz-011": {
+      "id": "daz-011-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Obwohl der Zug Verspätung hatte, schafften die Reisenden es dennoch, rechtzeitig am Bahnhof ___ .",
+      "options": [
+        "anzukommen",
+        "dass sie ankommen",
+        "ankommen",
+        "angekommen"
+      ],
+      "correctIndex": 0,
+      "answer": "anzukommen",
+      "translationFa": "با وجود تأخیر قطار، مسافران همچنان موفق شدند به‌وقت در ایستگاه برسند.",
+      "shortExplanation": {
+        "de": "„Schaffen es“ wird mit einem zu‑Infinitiv fortgesetzt; bei trennbaren Verben wie „ankommen“ wird das „zu“ zwischen Präfix und Stamm eingefügt, also „anzukommen“.",
+        "fa": "«Schaffen es» با zu+مصدر ادامه می‌یابد؛ در افعال جداشدنی مثل «ankommen» حرف «zu» بین پیشوند و ریشه قرار می‌گیرد، بنابراین «anzukommen» درست است."
+      },
+      "reason": "Inserted a subordinate concessive clause and a separable verb to raise difficulty."
+    },
+    "daz-012": {
+      "id": "daz-012-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Angesichts der komplexen Materie ist es für Studierende sinnvoll, die Fachliteratur regelmäßig ___ .",
+      "options": [
+        "zu lesen",
+        "dass sie lesen",
+        "lesen",
+        "gelesen"
+      ],
+      "correctIndex": 0,
+      "answer": "zu lesen",
+      "translationFa": "با توجه به موضوع پیچیده، برای دانشجویان منطقی است که مرتباً ادبیات تخصصی را بخوانند.",
+      "shortExplanation": {
+        "de": "Nach „es ist sinnvoll“ folgt bei allgemeinem Subjekt der zu‑Infinitiv; hier passt nur „zu lesen“.",
+        "fa": "پس از «es ist sinnvoll» وقتی فاعل عمومی است، zu+مصدر می‌آید؛ تنها «zu lesen» مناسب است."
+      },
+      "reason": "Used a genitive prepositional phrase, a less frequent noun, and a generic subject to increase complexity."
+    },
+    "daz-013": {
+      "id": "daz-013-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Es lohnt sich für die meisten Studierenden, bereits vor Sonnenaufgang ___ .",
+      "options": [
+        "dass sie aufstehen",
+        "aufstehen",
+        "aufgestanden",
+        "aufzustehen"
+      ],
+      "correctIndex": 3,
+      "answer": "aufzustehen",
+      "translationFa": "برای اکثر دانشجویان ارزش دارد که حتی قبل از طلوع آفتاب بیدار شوند.",
+      "shortExplanation": {
+        "de": "Der Ausdruck „es lohnt sich“ verlangt einen zu‑Infinitiv, hier also „aufzustehen“.",
+        "fa": "عبارت «es lohnt sich» نیازمند zu‑Infinitiv است، بنابراین «aufzustehen» صحیح است."
+      },
+      "reason": "Longer sentence with a subordinate clause and plural subject increases syntactic load."
+    },
+    "daz-014": {
+      "id": "daz-014-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Trotz aller Vorbereitungen habe ich große Angst davor, bei der morgigen Prüfung ___ .",
+      "options": [
+        "zu scheitern",
+        "dass ich scheitere",
+        "scheitern",
+        "gescheitert"
+      ],
+      "correctIndex": 0,
+      "answer": "zu scheitern",
+      "translationFa": "با وجود تمام آمادگی‌ها، من ترس زیادی دارم که در امتحان فردا شکست بخورم.",
+      "shortExplanation": {
+        "de": "Nach „Angst haben davor“ folgt zwingend der zu‑Infinitiv „zu scheitern“.",
+        "fa": "پس از «Angst haben davor» باید zu‑Infinitiv بیاید، بنابراین «zu scheitern» درست است."
+      },
+      "reason": "Added concessive clause and genitive prepositional phrase raises difficulty."
+    },
+    "daz-015": {
+      "id": "daz-015-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Nach langem Überlegen entscheidet sich die erfahrene Managerin, das lukrative Angebot ___ .",
+      "options": [
+        "dass sie annimmt",
+        "anzunehmen",
+        "annehmen",
+        "angenommen"
+      ],
+      "correctIndex": 1,
+      "answer": "anzunehmen",
+      "translationFa": "پس از تفکر طولانی، مدیر ارشد تصمیم می‌گیرد پیشنهاد سودآور را بپذیرد.",
+      "shortExplanation": {
+        "de": "Das Verb „sich entscheiden“ erfordert den zu‑Infinitiv „anzunehmen“.",
+        "fa": "فعل «sich entscheiden» با zu‑Infinitivِ جداشدنی «anzunehmen» ادامه می‌یابد."
+      },
+      "reason": "Inserted a relative clause and a less frequent feminine noun to increase complexity."
+    },
+    "trv-001": {
+      "id": "trv-001-r1",
+      "level": "B1",
+      "difficulty": 3,
+      "prompt": "Obwohl ich sehr müde bin, ___ ich jeden Morgen um sechs Uhr auf.",
+      "options": [
+        "stehe",
+        "stehst",
+        "stehen",
+        "gestanden"
+      ],
+      "correctIndex": 0,
+      "answer": "stehe",
+      "translationFa": "با وجود اینکه خیلی خسته‌ام، من هر روز صبح ساعت شش بیدار می‌شوم.",
+      "shortExplanation": {
+        "de": "Im Nebensatz „Obwohl ich sehr müde bin“ steht das finite Verb am Ende, aber im Hauptsatz folgt „stehe“ auf Position zwei und das Präfix „auf“ am Satzende.",
+        "fa": "در جملهٔ فرعی «Obwohl ...» فعل در پایان می‌آید، اما در جملهٔ اصلی «stehe» در جایگاه دوم قرار می‌گیرد و پیشوند «auf» به پایان جمله می‌رود."
+      },
+      "reason": "Added subordinate clause and longer context, requiring correct verb position in main clause."
+    },
+    "trv-002": {
+      "id": "trv-002-r1",
+      "level": "B1",
+      "difficulty": 3,
+      "prompt": "Bitte ___ Sie die schwere Eichentür zu!",
+      "options": [
+        "machen",
+        "mach",
+        "machte",
+        "gemacht"
+      ],
+      "correctIndex": 0,
+      "answer": "machen",
+      "translationFa": "لطفاً درِ سنگینِ بلوط را ببندید!",
+      "shortExplanation": {
+        "de": "Im höflichen Imperativ steht „machen Sie … zu“; das finite Verb „machen“ steht auf Position eins, das Präfix „zu“ am Satzende.",
+        "fa": "در امر مؤدبانه «machen Sie … zu» فعل محدود «machen» در جایگاه اول قرار می‌گیرد و پیشوند «zu» به پایان جمله می‌رود."
+      },
+      "reason": "Added formal imperative with heavy noun, requiring correct verb form and position."
+    },
+    "trv-003": {
+      "id": "trv-003-r1",
+      "level": "B1",
+      "difficulty": 3,
+      "prompt": "Nachdem die Gruppe der Studenten die ganze Nacht gereist war, ___ wir morgen früh in Berlin an.",
+      "options": [
+        "kommen",
+        "komme",
+        "kommst",
+        "kommt"
+      ],
+      "correctIndex": 0,
+      "answer": "kommen",
+      "translationFa": "پس از اینکه گروه دانشجویان всю شب سفر کرده بود، ما فردا صبح زود در برلین می‌رسیم.",
+      "shortExplanation": {
+        "de": "Im Hauptsatz nach dem Nebensatz steht das finite Verb „kommen“ auf Position zwei, das Präfix „an“ wandert ans Satzende.",
+        "fa": "در جملهٔ اصلی پس از جملهٔ فرعی، فعل محدود «kommen» در جایگاه دوم قرار می‌گیرد و پیشوند «an» به پایان جمله می‌رود."
+      },
+      "reason": "Added subordinate clause with genitive plural noun phrase, increasing sentence complexity."
+    },
+    "vda-001": {
+      "id": "vda-001-r1",
+      "level": "B1",
+      "difficulty": 3,
+      "prompt": "Obwohl er sehr beschäftigt war, konnte er ___ trotzdem bei der komplizierten Aufgabe helfen?",
+      "options": [
+        "mich",
+        "ich",
+        "mein",
+        "mir"
+      ],
+      "correctIndex": 3,
+      "answer": "mir",
+      "translationFa": "اگرچه او بسیار مشغول بود، اما می‌توانست باز هم به من در انجام کار پیچیده کمک کند؟",
+      "shortExplanation": {
+        "de": "Das Verb „helfen“ verlangt den Dativ, daher ist das Pronomen „mir“ die einzig richtige Form.",
+        "fa": "فعل «helfen» داتیو می‌خواهد، بنابراین ضمیر «mir» تنها شکل درست است."
+      },
+      "reason": "Added subordinate clause and longer context, making case identification less obvious."
+    },
+    "vda-002": {
+      "id": "vda-002-r1",
+      "level": "B1",
+      "difficulty": 3,
+      "prompt": "Nachdem sie mir die Unterlagen zugeschickt hatte, dankte ich ___ herzlich für die prompte Unterstützung.",
+      "options": [
+        "ihr",
+        "sie",
+        "ihrer",
+        "ihre"
+      ],
+      "correctIndex": 0,
+      "answer": "ihr",
+      "translationFa": "پس از اینکه او اسناد را برای من ارسال کرد، من از او به خاطر پشتیبانی سریع تشکر کردم.",
+      "shortExplanation": {
+        "de": "Das Verb „danken“ steht mit Dativ, deshalb muss das Pronomen „ihr“ im Dativ stehen.",
+        "fa": "فعل «danken» با داتیو استفاده می‌شود، بنابراین ضمیر «ihr» باید در داتیو باشد."
+      },
+      "reason": "Embedded subordinate clause and shift of subject increase processing load."
+    },
+    "vda-003": {
+      "id": "vda-003-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Trotz des starken Regens folgte der treue Schäferhund ___ unermüdlich durch den matschigen Wald.",
+      "options": [
+        "ihren Besitzern",
+        "ihre Besitzer",
+        "ihrer Besitzer",
+        "ihres Besitzers"
+      ],
+      "correctIndex": 0,
+      "answer": "ihren Besitzern",
+      "translationFa": "با وجود باران شدید، سگ چرای وفادار به صاحبان خود به طور بی‌وقفه در جنگل گل‌آلود پیروی کرد.",
+      "shortExplanation": {
+        "de": "Das Verb „folgen“ verlangt den Dativ, daher ist die Pluralform „ihren Besitzern“ korrekt.",
+        "fa": "فعل «folgen» داتیو می‌خواهد، بنابراین فرم جمع «ihren Besitzern» درست است."
+      },
+      "reason": "Used plural dative noun phrase and genitive prepositional phrase, increasing morphological complexity."
+    },
+    "vda-004": {
+      "id": "vda-004-r1",
+      "level": "B1",
+      "difficulty": 3,
+      "prompt": "Obwohl der alte Laptop kaputt ist, gehört der neue Computer ___.",
+      "options": [
+        "meine Cousine",
+        "meinen Cousine",
+        "meiner Cousine",
+        "meinem Cousine"
+      ],
+      "correctIndex": 2,
+      "answer": "meiner Cousine",
+      "translationFa": "اگرچه لپ‌تاپ قدیمی خراب است، کامپیوتر جدید متعلق به خواهرم است.",
+      "shortExplanation": {
+        "de": "Das Verb „gehören“ verlangt den Dativ, daher ist „meiner Cousine“ die richtige Form.",
+        "fa": "فعل «gehören» داتیو می‌خواهد، بنابراین «meiner Cousine» صحیح است."
+      },
+      "reason": "Longer sentence with subordinate clause and less common feminine noun 'Cousine'."
+    },
+    "vda-005": {
+      "id": "vda-005-r1",
+      "level": "B1",
+      "difficulty": 3,
+      "prompt": "Nachdem wir die Renovierung abgeschlossen haben, gefällt die modernisierte Wohnung ___ besonders gut.",
+      "options": [
+        "wir",
+        "unser",
+        "unsere",
+        "uns"
+      ],
+      "correctIndex": 3,
+      "answer": "uns",
+      "translationFa": "پس از اینکه ما نوسازی را تمام کردیم، آپارتمان نوسازی شده به ما به ویژه خوش می‌آید.",
+      "shortExplanation": {
+        "de": "Das Verb „gefallen“ steht mit Dativ, deshalb ist das Pronomen „uns“ richtig.",
+        "fa": "فعل «gefallen» با داتیو استفاده می‌شود، بنابراین ضمیر «uns» درست است."
+      },
+      "reason": "Complex sentence with temporal subordinate clause and plural context."
+    },
+    "vda-006": {
+      "id": "vda-006-r1",
+      "level": "B1",
+      "difficulty": 3,
+      "prompt": "Obwohl der Stoff sehr steif ist, passt der maßgeschneiderte Mantel ___ immer noch nicht richtig.",
+      "options": [
+        "mir",
+        "mich",
+        "ich",
+        "mein"
+      ],
+      "correctIndex": 0,
+      "answer": "mir",
+      "translationFa": "اگرچه پارچه بسیار سفت است، پالتو سفارشی هنوز به من به درستی نمی‌خورد.",
+      "shortExplanation": {
+        "de": "Das Verb „passen“ verlangt den Dativ, daher ist das Pronomen „mir“ die korrekte Form.",
+        "fa": "فعل «passen» داتیو می‌خواهد، بنابراین ضمیر «mir» صحیح است."
+      },
+      "reason": "Subordinate clause with adjective 'maßgeschneiderte' and less frequent noun 'Mantel'."
+    },
+    "vda-008": {
+      "id": "vda-008-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Nachdem die Party zu Ende war, gratulierten die Verwandten dem Jubilar ___ noch einmal herzlich zum Geburtstag.",
+      "options": [
+        "ihn",
+        "er",
+        "ihm",
+        "sein"
+      ],
+      "correctIndex": 2,
+      "answer": "ihm",
+      "translationFa": "بعد از اینکه مهمانی به پایان رسید، خویشان به جوبیلار یک بار دیگر به مناسبت تولد به او تبریک گفتند.",
+      "shortExplanation": {
+        "de": "Das Verb gratulieren verlangt den Dativ, deshalb steht hier das Pronomen ihm.",
+        "fa": "فعل تبریک گفتن داتیو می‌خواهد، بنابراین ضمیر ihm اینجا درست است."
+      },
+      "reason": "Introduced a temporal subordinate clause and a dative noun phrase, requiring the learner to select the correct third‑person dative pronoun."
+    },
+    "vda-009": {
+      "id": "vda-009-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Obwohl der Vortrag lang war, musste ich ___ aufmerksam zuhören.",
+      "options": [
+        "ihn",
+        "er",
+        "ihm",
+        "sein"
+      ],
+      "correctIndex": 2,
+      "answer": "ihm",
+      "translationFa": "با وجود اینکه سخنرانی طولانی بود، باید به او به دقت گوش دهم.",
+      "shortExplanation": {
+        "de": "Das Verb zuhören verlangt den Dativ, daher ist das Pronomen ihm richtig.",
+        "fa": "فعل گوش دادن داتیو می‌خواهد، بنابراین ضمیر ihm اینجا درست است."
+      },
+      "reason": "Replaced the noun with a pronoun and added a concessive clause, increasing difficulty."
+    },
+    "b1-q-passiv-c-p12": {
+      "id": "b1-q-passiv-c-p12-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Falls ich an deiner Stelle ___ , hätte ich die Einladung zum Konzert angenommen.",
+      "options": [
+        "wäre",
+        "war",
+        "bin",
+        "wäre gewesen"
+      ],
+      "correctIndex": 0,
+      "answer": "wäre",
+      "translationFa": "اگر به جای تو بودم، دعوت به کنسرت را می‌پذیرفتم.",
+      "shortExplanation": {
+        "de": "Die richtige Form ist „wäre“, weil der Konjunktiv II einen irrealen Vergleich ausdrückt.",
+        "fa": "فرم درست «wäre» است، چون Konjunktiv II مقایسه‌ی غیرواقعی را نشان می‌دهد."
+      },
+      "reason": "Longer sentence with a subordinate clause and a less frequent noun phrase; distractors include indicative past, present, and pluperfect subjunctive."
+    },
+    "b1-q-passiv-c-p13": {
+      "id": "b1-q-passiv-c-p13-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Obwohl ich bereits viel zu tun habe, ___ ich gerne mehr Zeit für das Projekt.",
+      "options": [
+        "hätte",
+        "hatte",
+        "habe",
+        "würde haben"
+      ],
+      "correctIndex": 0,
+      "answer": "hätte",
+      "translationFa": "با وجود اینکه از قبل کارهای زیادی دارم، می‌خواستم وقت بیشتری برای پروژه داشته باشم.",
+      "shortExplanation": {
+        "de": "Die richtige Form ist „hätte“, weil der Konjunktiv II einen Wunsch im Kontrast zur Realität ausdrückt.",
+        "fa": "فرم درست «hätte» است، چون Konjunktiv II یک آرزو در تضاد با واقعیت را بیان می‌کند."
+      },
+      "reason": "Added a concessive clause and a genitive noun phrase; distractors include indicative past, present, and an incorrect modal construction."
+    },
+    "b1-q-passiv-c-p14": {
+      "id": "b1-q-passiv-c-p14-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Wenn ich an deiner Stelle wäre, ___ ich die schwierigen Vokabeln systematisch wiederholen.",
+      "options": [
+        "würde",
+        "werde",
+        "wurde",
+        "wäre"
+      ],
+      "correctIndex": 0,
+      "answer": "würde",
+      "translationFa": "اگر به جای تو بودم، واژگان سخت را به صورت سیستماتیک تکرار می‌کردم.",
+      "shortExplanation": {
+        "de": "Die richtige Form ist „würde“, weil der Konjunktiv II mit „würde“ + Infinitiv eine irrealen Handlungsfolge bildet.",
+        "fa": "فرم درست «würde» است، چون Konjunktiv II با «würde» + مصدر یک توالی عمل غیرواقعی می‌سازد."
+      },
+      "reason": "Embedded a conditional clause and a plural accusative object; distractors include future, past passive, and subjunctive of sein."
+    },
+    "b1-q-passiv-c-p15": {
+      "id": "b1-q-passiv-c-p15-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Es ___ sehr erfreulich, wenn du morgen frühzeitig kommen könntest, damit wir das Projekt gemeinsam besprechen können.",
+      "options": [
+        "wäre",
+        "war",
+        "ist",
+        "wird"
+      ],
+      "correctIndex": 0,
+      "answer": "wäre",
+      "translationFa": "بسیار خوشایند خواهد بود اگر تو فردا زود بیایی تا بتوانیم پروژه را به طور مشترک بررسی کنیم.",
+      "shortExplanation": {
+        "de": "Das Verb „wäre“ steht im Konjunktiv II, weil der Nebensatz mit „wenn“ eine irrealen Bedingung ausdrückt.",
+        "fa": "فعل «wäre» در Konjunktiv II است چون جمله شرطی با «wenn» یک شرط غیرواقعی بیان می‌کند."
+      },
+      "reason": "Longer sentence with subordinate purpose clause and less frequent adjective 'erfreulich'."
+    },
+    "b1-q-passiv-c-p30": {
+      "id": "b1-q-passiv-c-p30-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Wenn ich deutlich mehr freie Zeit ___ , würde ich eine ausgedehnte Reise nach Südamerika unternehmen.",
+      "options": [
+        "hätte",
+        "habe",
+        "hatte",
+        "würde"
+      ],
+      "correctIndex": 0,
+      "answer": "hätte",
+      "translationFa": "اگر من زمان آزاد بسیار بیشتری داشتم، یک سفر طولانی به آمریکای جنوبی انجام می‌دادم.",
+      "shortExplanation": {
+        "de": "Im Konjunktiv II lautet die Form von „haben“ für die 1. Person Singular „hätte“, da der Bedingungssatz irreal ist.",
+        "fa": "در Konjunktiv II شکل «haben» برای شخص اول مفرد «hätte» است، چون جمله شرطی غیرواقعی است."
+      },
+      "reason": "Added adverb 'deutlich', genitive 'freie Zeit', longer main clause with prepositional phrase."
+    },
+    "b1-q-passiv-c-p31": {
+      "id": "b1-q-passiv-c-p31-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Wenn ich unerwartet reich ___ , würde ich ein historisches Fachwerkhaus in der Altstadt erwerben.",
+      "options": [
+        "wäre",
+        "war",
+        "bin",
+        "würde"
+      ],
+      "correctIndex": 0,
+      "answer": "wäre",
+      "translationFa": "اگر من به طور غیرمنتظره ثروتمند بودم، یک خانه تاریخی با کف چوبی در شهر قدیمی خریداری می‌کردم.",
+      "shortExplanation": {
+        "de": "Der Konjunktiv II von „sein“ in der 1. Person Singular ist „wäre“, weil der Nebensatz eine irrealen Bedingung beschreibt.",
+        "fa": "Konjunktiv II از «sein» برای شخص اول مفرد «wäre» است، چون جمله شرطی غیرواقعی را توصیف می‌کند."
+      },
+      "reason": "Added adverb 'unerwartet', less frequent noun 'Fachwerkhaus', genitive 'der Altstadt'."
+    },
+    "b1-q-passiv-c-p33": {
+      "id": "b1-q-passiv-c-p33-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Es ___ schön, wenn du morgen früh kämst, damit wir pünktlich abreisen können.",
+      "options": [
+        "wäre",
+        "war",
+        "ist",
+        "wird"
+      ],
+      "correctIndex": 0,
+      "answer": "wäre",
+      "translationFa": "اگر تو فردا زود صبح برمی‌دادی، ما می‌توانستیم به موقع حرکت کنیم، این خوب می‌شد.",
+      "shortExplanation": {
+        "de": "Die richtige Form ist „wäre“, weil der Konjunktiv II einen irrealen Wunsch ausdrückt.",
+        "fa": "فرم درست «wäre» است، چون كونجونكتيو II یک آرزو غیر واقعی را بیان می‌کند."
+      },
+      "reason": "Longer sentence with subordinate purpose clause increases processing load."
+    },
+    "b1-q-passiv-c-p4": {
+      "id": "b1-q-passiv-c-p4-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Wenn ich reich ___ und über ein großes Vermögen verfügte, würde ich eine Weltreise mit meinen Freunden unternehmen.",
+      "options": [
+        "wäre",
+        "war",
+        "bin",
+        "werde"
+      ],
+      "correctIndex": 0,
+      "answer": "wäre",
+      "translationFa": "اگر من ثروتمند بودم و دارایی زیادی داشتم، یک سفر جهانی با دوستانم انجام می‌دادم.",
+      "shortExplanation": {
+        "de": "Der Konjunktiv II „wäre“ passt, weil der Nebensatz eine irrealen Bedingung ausdrückt.",
+        "fa": "كونجونكتيو II «wäre» مناسب است، چون جمله شرطی غیر واقعی است."
+      },
+      "reason": "Added coordinate clause with genitive and plural noun, more complex syntax."
+    },
+    "b1-q-passiv-c-p5": {
+      "id": "b1-q-passiv-c-p5-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Ich ___ dir gerne helfen, wenn ich nicht so viel Arbeit hätte, aber ich habe keine Zeit.",
+      "options": [
+        "würde",
+        "werde",
+        "wurde",
+        "bin"
+      ],
+      "correctIndex": 0,
+      "answer": "würde",
+      "translationFa": "من دوست داشتم به تو کمک کنم، اگر کار زیادی نداشتم، اما وقت ندارم.",
+      "shortExplanation": {
+        "de": "Die Form „würde“ ist richtig, weil der Konjunktiv II mit „würde“ den irrealen Wunsch ausdrückt.",
+        "fa": "فرم «würde» درست است، چون كونجونكتيو II با «würde» آرزو غیر واقعی را نشان می‌دهد."
+      },
+      "reason": "Added conditional subordinate clause and contrast, increasing difficulty."
+    },
+    "b1-q-passiv-c-p6": {
+      "id": "b1-q-passiv-c-p6-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Es ___ sehr schön, wenn du morgen früh kommen könntest, damit wir gemeinsam frühstücken können.",
+      "options": [
+        "wäre",
+        "ist",
+        "war",
+        "wären"
+      ],
+      "correctIndex": 0,
+      "answer": "wäre",
+      "translationFa": "اگر تو فردا زود بیایی تا بتوانیم با هم صبحانه بخوریم، خیلی عالی خواهد بود.",
+      "shortExplanation": {
+        "de": "Der Konjunktiv II „wäre“ drückt einen höflichen Wunsch in einem Nebensatz aus.",
+        "fa": "در این جمله «wäre» برای بیان یک Wunsch مؤدبانه در یک جمله فرعی استفاده شده است."
+      },
+      "reason": "Longer sentence with subordinate clause and plural distractor 'wären'."
+    },
+    "b1-q-passiv-c-p8": {
+      "id": "b1-q-passiv-c-p8-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Könntest du mir bitte ___, die schweren Koffer in den dritten Stock zu tragen?",
+      "options": [
+        "hilfst",
+        "geholfen",
+        "helfen",
+        "halfst"
+      ],
+      "correctIndex": 2,
+      "answer": "helfen",
+      "translationFa": "می‌توانی لطفاً به من کمک کنی تا این کیف‌های سنگین را به طبقه سوم ببری؟",
+      "shortExplanation": {
+        "de": "Nach dem Modalverb „könntest“ steht der Infinitiv „helfen“ im Satz.",
+        "fa": "بعد از فعل مُدال «könntest» فعل اصلی به صورت مصدر «helfen» می‌آید."
+      },
+      "reason": "Added subordinate infinitive clause and more distractors."
+    }
+  }
 }
