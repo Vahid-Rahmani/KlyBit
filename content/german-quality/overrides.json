@@ -1020,6 +1020,66 @@
         "fa": "فرم درست «würde» است، چون Konjunktiv II با «würde» + مصدر یک توالی عمل غیرواقعی می‌سازد."
       },
       "reason": "Embedded a conditional clause and a plural accusative object; distractors include future, past passive, and subjunctive of sein."
+    },
+    "b1-q-passiv-c-p15": {
+      "id": "b1-q-passiv-c-p15-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Es ___ sehr erfreulich, wenn du morgen frühzeitig kommen könntest, damit wir das Projekt gemeinsam besprechen können.",
+      "options": [
+        "wäre",
+        "war",
+        "ist",
+        "wird"
+      ],
+      "correctIndex": 0,
+      "answer": "wäre",
+      "translationFa": "بسیار خوشایند خواهد بود اگر تو فردا زود بیایی تا بتوانیم پروژه را به طور مشترک بررسی کنیم.",
+      "shortExplanation": {
+        "de": "Das Verb „wäre“ steht im Konjunktiv II, weil der Nebensatz mit „wenn“ eine irrealen Bedingung ausdrückt.",
+        "fa": "فعل «wäre» در Konjunktiv II است چون جمله شرطی با «wenn» یک شرط غیرواقعی بیان می‌کند."
+      },
+      "reason": "Longer sentence with subordinate purpose clause and less frequent adjective 'erfreulich'."
+    },
+    "b1-q-passiv-c-p30": {
+      "id": "b1-q-passiv-c-p30-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Wenn ich deutlich mehr freie Zeit ___ , würde ich eine ausgedehnte Reise nach Südamerika unternehmen.",
+      "options": [
+        "hätte",
+        "habe",
+        "hatte",
+        "würde"
+      ],
+      "correctIndex": 0,
+      "answer": "hätte",
+      "translationFa": "اگر من زمان آزاد بسیار بیشتری داشتم، یک سفر طولانی به آمریکای جنوبی انجام می‌دادم.",
+      "shortExplanation": {
+        "de": "Im Konjunktiv II lautet die Form von „haben“ für die 1. Person Singular „hätte“, da der Bedingungssatz irreal ist.",
+        "fa": "در Konjunktiv II شکل «haben» برای شخص اول مفرد «hätte» است، چون جمله شرطی غیرواقعی است."
+      },
+      "reason": "Added adverb 'deutlich', genitive 'freie Zeit', longer main clause with prepositional phrase."
+    },
+    "b1-q-passiv-c-p31": {
+      "id": "b1-q-passiv-c-p31-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Wenn ich unerwartet reich ___ , würde ich ein historisches Fachwerkhaus in der Altstadt erwerben.",
+      "options": [
+        "wäre",
+        "war",
+        "bin",
+        "würde"
+      ],
+      "correctIndex": 0,
+      "answer": "wäre",
+      "translationFa": "اگر من به طور غیرمنتظره ثروتمند بودم، یک خانه تاریخی با کف چوبی در شهر قدیمی خریداری می‌کردم.",
+      "shortExplanation": {
+        "de": "Der Konjunktiv II von „sein“ in der 1. Person Singular ist „wäre“, weil der Nebensatz eine irrealen Bedingung beschreibt.",
+        "fa": "Konjunktiv II از «sein» برای شخص اول مفرد «wäre» است، چون جمله شرطی غیرواقعی را توصیف می‌کند."
+      },
+      "reason": "Added adverb 'unerwartet', less frequent noun 'Fachwerkhaus', genitive 'der Altstadt'."
     }
   }
 }
