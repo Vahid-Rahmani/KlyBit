@@ -1080,6 +1080,66 @@
         "fa": "Konjunktiv II از «sein» برای شخص اول مفرد «wäre» است، چون جمله شرطی غیرواقعی را توصیف می‌کند."
       },
       "reason": "Added adverb 'unerwartet', less frequent noun 'Fachwerkhaus', genitive 'der Altstadt'."
+    },
+    "b1-q-passiv-c-p33": {
+      "id": "b1-q-passiv-c-p33-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Es ___ schön, wenn du morgen früh kämst, damit wir pünktlich abreisen können.",
+      "options": [
+        "wäre",
+        "war",
+        "ist",
+        "wird"
+      ],
+      "correctIndex": 0,
+      "answer": "wäre",
+      "translationFa": "اگر تو فردا زود صبح برمی‌دادی، ما می‌توانستیم به موقع حرکت کنیم، این خوب می‌شد.",
+      "shortExplanation": {
+        "de": "Die richtige Form ist „wäre“, weil der Konjunktiv II einen irrealen Wunsch ausdrückt.",
+        "fa": "فرم درست «wäre» است، چون كونجونكتيو II یک آرزو غیر واقعی را بیان می‌کند."
+      },
+      "reason": "Longer sentence with subordinate purpose clause increases processing load."
+    },
+    "b1-q-passiv-c-p4": {
+      "id": "b1-q-passiv-c-p4-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Wenn ich reich ___ und über ein großes Vermögen verfügte, würde ich eine Weltreise mit meinen Freunden unternehmen.",
+      "options": [
+        "wäre",
+        "war",
+        "bin",
+        "werde"
+      ],
+      "correctIndex": 0,
+      "answer": "wäre",
+      "translationFa": "اگر من ثروتمند بودم و دارایی زیادی داشتم، یک سفر جهانی با دوستانم انجام می‌دادم.",
+      "shortExplanation": {
+        "de": "Der Konjunktiv II „wäre“ passt, weil der Nebensatz eine irrealen Bedingung ausdrückt.",
+        "fa": "كونجونكتيو II «wäre» مناسب است، چون جمله شرطی غیر واقعی است."
+      },
+      "reason": "Added coordinate clause with genitive and plural noun, more complex syntax."
+    },
+    "b1-q-passiv-c-p5": {
+      "id": "b1-q-passiv-c-p5-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Ich ___ dir gerne helfen, wenn ich nicht so viel Arbeit hätte, aber ich habe keine Zeit.",
+      "options": [
+        "würde",
+        "werde",
+        "wurde",
+        "bin"
+      ],
+      "correctIndex": 0,
+      "answer": "würde",
+      "translationFa": "من دوست داشتم به تو کمک کنم، اگر کار زیادی نداشتم، اما وقت ندارم.",
+      "shortExplanation": {
+        "de": "Die Form „würde“ ist richtig, weil der Konjunktiv II mit „würde“ den irrealen Wunsch ausdrückt.",
+        "fa": "فرم «würde» درست است، چون كونجونكتيو II با «würde» آرزو غیر واقعی را نشان می‌دهد."
+      },
+      "reason": "Added conditional subordinate clause and contrast, increasing difficulty."
     }
   }
 }
