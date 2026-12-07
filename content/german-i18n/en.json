@@ -509,6 +509,11 @@
   "q:b1-q-wechsel-c-w17:t": "He is sitting on the chair.",
   "q:b1-q-wechsel-c-w17:x": "In \"Er sitzt … Stuhl,\" the correct form is \"auf dem.\" Wechselpräpositionen use the dative for a position (Wo?) and the accusative for movement toward a destination (Wohin?).",
   "q:b1-q-wechsel-c-w25:t": "I hang the jacket in the closet.",
+  "q:b1-q-wechsel-c-w25:x": "The correct answer is “in den”. Two-way prepositions take the dative for a static position (where?) and the accusative for motion toward a goal (where to?).",
+  "q:b1-q-wechsel-c-w26:t": "The jacket hangs in the wardrobe.",
+  "q:b1-q-wechsel-c-w26:x": "The correct form is “im”. Two-way prepositions take the dative for a static position (where?) and the accusative for motion toward a goal (where to?).",
+  "q:b1-q-wechsel-c-w27:t": "We lay the blanket on the floor.",
+  "q:b1-q-wechsel-c-w27:x": "The correct answer is “auf den”. Two-way prepositions take the dative for a static position (where?) and the accusative for motion toward a goal (where to?).",
   "q:b1-q-wechsel-c-w2:t": "The lamp stands on the table.",
   "q:b1-q-wechsel-c-w2:x": "The correct form is 'auf dem' because 'stehen' describes a static position (wo?), requiring the dative case with the two-way preposition 'auf'.",
   "q:b1-q-wechsel-c-w3:t": "We go into the kitchen.",
@@ -558,5 +563,10 @@
   "q:b1-q-wechsel-m-w3:t": "We go into the kitchen.",
   "q:b1-q-wechsel-m-w3:x": "The correct order is: \"Wir gehen in die Küche.\" Wechselpräpositionen take the dative for a static position (Wo?) and the accusative for movement toward a goal (Wohin?).",
   "q:b1-q-wechsel-m-w4:t": "The cat sleeps on the sofa.",
-  "q:b1-q-wechsel-m-w4:x": "The correct order is: \"Die Katze schläft auf dem Sofa.\" Wechselpräpositionen take the dative for a static position (Wo?) and the accusative for movement toward a goal (Wohin?)."
+  "q:b1-q-wechsel-m-w4:x": "The correct order is: \"Die Katze schläft auf dem Sofa.\" Wechselpräpositionen take the dative for a static position (Wo?) and the accusative for movement toward a goal (Wohin?).",
+  "q:b1-q-wechsel-m-w5:t": "I hang the picture on the wall.",
+  "q:b1-q-wechsel-m-w5:x": "The correct word order is “Ich hänge das Bild an die Wand.” Two-way prepositions use the dative for a position (where?) and the accusative for movement toward a destination (where to?).",
+  "q:b1-q-wechsel-m-w6:t": "The picture hangs on the wall.",
+  "q:b1-q-wechsel-m-w6:x": "The correct word order is “Das Bild hängt an der Wand.” Two-way prepositions use the dative for a position (where?) and the accusative for movement toward a destination (where to?).",
+  "q:b1-q-wechsel-m-w7:t": "The dog lies under the table."
 }
