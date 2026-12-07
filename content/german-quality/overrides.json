@@ -1180,6 +1180,46 @@
         "fa": "بعد از فعل مُدال «könntest» فعل اصلی به صورت مصدر «helfen» می‌آید."
       },
       "reason": "Added subordinate infinitive clause and more distractors."
+    },
+    "vda-012": {
+      "id": "vda-012-r1",
+      "level": "B1",
+      "difficulty": 3,
+      "prompt": "Nachdem der Koch die Gewürze hinzugefügt hatte, schmeckte die Suppe ___ besonders gut.",
+      "options": [
+        "den Kindern",
+        "die Kinder",
+        "der Kinder",
+        "dem Kindern"
+      ],
+      "correctIndex": 0,
+      "answer": "den Kindern",
+      "translationFa": "بعد از اینکه آشپز ادویه‌ها را اضافه کرد، سوپ برای بچه‌ها مخصوصاً خوشمزه شد.",
+      "shortExplanation": {
+        "de": "Das Verb \"schmecken\" steht mit Dativ, deshalb muss man \"den Kindern\" verwenden.",
+        "fa": "فعل «schmecken» با داتیو به کار می‌رود، بنابراین باید «den Kindern» استفاده شود."
+      },
+      "reason": "Complex sentence with temporal clause, plural dative, and plausible case/gender distractors."
+    },
+    "vda-013": {
+      "id": "vda-013-r1",
+      "level": "B2",
+      "difficulty": 3,
+      "prompt": "Trotz der unerwarteten Schwierigkeiten ist das Experiment ___ schließlich gelungen.",
+      "options": [
+        "dem Forschungsteam",
+        "das Forschungsteam",
+        "des Forschungsteams",
+        "den Forschungsteam"
+      ],
+      "correctIndex": 0,
+      "answer": "dem Forschungsteam",
+      "translationFa": "با وجود مشکلات غیرمنتظره، آزمایش در نهایت برای تیم تحقیق موفق بود.",
+      "shortExplanation": {
+        "de": "Das Verb \"gelingen\" erfordert den Dativ, darum ist \"dem Forschungsteam\" korrekt.",
+        "fa": "فعل «gelingen» داتیو می‌طلبد، بنابراین «dem Forschungsteam» صحیح است."
+      },
+      "reason": "Subordinate concession clause, less frequent neuter collective noun, genitive and nominative distractors."
     }
   }
 }
