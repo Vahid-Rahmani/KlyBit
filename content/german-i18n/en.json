@@ -504,6 +504,11 @@
   "q:b1-q-wechsel-c-w14:x": "The correct choice is \"im\" in \"Die Kinder spielen … Garten.\" Wechselpräpositionen take the dative for a static position (where?) and the accusative for motion toward a goal (where to?).",
   "q:b1-q-wechsel-c-w15:t": "The children go into the garden.",
   "q:b1-q-wechsel-c-w15:x": "The correct answer is \"in den\" in \"Die Kinder gehen … Garten.\" Wechselpräpositionen take the dative for a position (where?) and the accusative for movement toward a goal (where to?).",
+  "q:b1-q-wechsel-c-w16:t": "He sits down on the chair.",
+  "q:b1-q-wechsel-c-w16:x": "In \"Er setzt sich … Stuhl,\" the correct form is \"auf den.\" Wechselpräpositionen use the dative for a position (Wo?) and the accusative for movement toward a destination (Wohin?).",
+  "q:b1-q-wechsel-c-w17:t": "He is sitting on the chair.",
+  "q:b1-q-wechsel-c-w17:x": "In \"Er sitzt … Stuhl,\" the correct form is \"auf dem.\" Wechselpräpositionen use the dative for a position (Wo?) and the accusative for movement toward a destination (Wohin?).",
+  "q:b1-q-wechsel-c-w25:t": "I hang the jacket in the closet.",
   "q:b1-q-wechsel-c-w2:t": "The lamp stands on the table.",
   "q:b1-q-wechsel-c-w2:x": "The correct form is 'auf dem' because 'stehen' describes a static position (wo?), requiring the dative case with the two-way preposition 'auf'.",
   "q:b1-q-wechsel-c-w3:t": "We go into the kitchen.",
@@ -541,6 +546,7 @@
   "q:b1-q-wechsel-m-w29:t": "He puts the bottle on the table.",
   "q:b1-q-wechsel-m-w29:x": "The correct order is \"Er stellt die Flasche auf den Tisch.\" The verb \"stellen\" indicates movement onto a surface, so the two-way preposition \"auf\" takes the accusative case. Two-way prepositions use dative for a static position and accusative for movement toward a goal.",
   "q:b1-q-wechsel-m-w2:t": "The lamp stands on the table.",
+  "q:b1-q-wechsel-m-w2:x": "The correct order is: \"Die Lampe steht auf dem Tisch.\" Wechselpräpositionen take the dative for a static position (Wo?) and the accusative for movement toward a goal (Wohin?).",
   "q:b1-q-wechsel-m-w30:t": "The bottle stands on the table.",
   "q:b1-q-wechsel-m-w30:x": "The correct order is: \"Die Flasche steht auf dem Tisch.\" Wechselpräpositionen take the dative for a static position (where?) and the accusative for motion toward a goal (where to?).",
   "q:b1-q-wechsel-m-w31:t": "She sits down at the window.",
@@ -548,5 +554,9 @@
   "q:b1-q-wechsel-m-w32:t": "She is sitting at the window.",
   "q:b1-q-wechsel-m-w32:x": "The correct order is: \"Sie sitzt am Fenster.\" Wechselpräpositionen take the dative for a static position (where?) and the accusative for motion toward a goal (where to?).",
   "q:b1-q-wechsel-m-w33:t": "The children are playing in the courtyard.",
-  "q:b1-q-wechsel-m-w33:x": "The correct order is \"Die Kinder spielen im Hof.\" Wechselpräpositionen use the dative for a location (where?) and the accusative for direction (where to?)."
+  "q:b1-q-wechsel-m-w33:x": "The correct order is \"Die Kinder spielen im Hof.\" Wechselpräpositionen use the dative for a location (where?) and the accusative for direction (where to?).",
+  "q:b1-q-wechsel-m-w3:t": "We go into the kitchen.",
+  "q:b1-q-wechsel-m-w3:x": "The correct order is: \"Wir gehen in die Küche.\" Wechselpräpositionen take the dative for a static position (Wo?) and the accusative for movement toward a goal (Wohin?).",
+  "q:b1-q-wechsel-m-w4:t": "The cat sleeps on the sofa.",
+  "q:b1-q-wechsel-m-w4:x": "The correct order is: \"Die Katze schläft auf dem Sofa.\" Wechselpräpositionen take the dative for a static position (Wo?) and the accusative for movement toward a goal (Wohin?)."
 }
